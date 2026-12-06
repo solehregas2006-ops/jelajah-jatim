@@ -1,4 +1,4 @@
-﻿# Jelajah Jatim
+# Jelajah Jatim
 
 Katalog dan rekomendasi destinasi wisata Jawa Timur berbasis HTML, CSS, dan JavaScript untuk hosting statis GitHub Pages. Tidak memakai backend atau API key berbayar.
 
@@ -48,3 +48,9 @@ data/photo-manifest.json
 assets/images/
 README.md
 ```
+
+## Katalog, favorit, dan akun lokal
+
+Katalog menyediakan pencarian serta filter kategori, kabupaten/kota, harga, dan ambang rating (filter harga/rating hanya memakai nilai yang tersedia), disertai pengurutan nama, rating, jumlah ulasan, atau rekomendasi. Kartu dan halaman detail memiliki tautan pencarian lokasi Google Maps; destinasi tanpa koordinat dicari memakai nama dan alamat yang tercatat. Destinasi bisa disimpan ke bagian **Suka**, terpisah per akun pada browser ini.
+
+Bagian profil menampilkan identitas dan ringkasan lokal, menyediakan pengelolaan preferensi, serta formulir ganti kata sandi. Tombol mata hanya mengubah visibilitas input. Kata sandi tidak disimpan sebagai teks; pembaruan memperbarui salt dan hash PBKDF2 di Local Storage. Ini tetap bukan autentikasi aman: data akun, foto/avatar, preferensi, rating, dan favorit hanya berada pada browser/perangkat masing-masing dan tidak tersinkronisasi antarperangkat.
