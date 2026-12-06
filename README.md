@@ -1,20 +1,20 @@
 # Jelajah Jatim
 
-Website katalog dan rekomendasi wisata Jawa Timur berbasis HTML, CSS, dan JavaScript murni. Tidak membutuhkan backend atau API key. Harga adalah referensi awal dan dapat berubah; cek informasi pengelola sebelum berkunjung.
+Website katalog dan rekomendasi wisata Jawa Timur berbasis HTML, CSS, dan JavaScript murni. Tidak membutuhkan backend atau API key. Dataset berisi 104 destinasi dari `dataset_hasil/final/wisata_final.csv` pada project Big Data lama; ID serta atribut sumber dipertahankan pada properti `source` di setiap entri `js/data.js`. Rating Puncak B29 yang tidak valid dipertahankan sebagai data sumber dan tidak ditampilkan sebagai rating katalog.
 
 ## Menjalankan
 
 - Cara termudah: buka `index.html` langsung di browser.
 - Untuk pengalaman lokal yang lebih konsisten, jalankan server statis (misalnya ekstensi Live Server di VS Code), lalu buka alamat lokal yang diberikan.
-- Peta Leaflet/OpenStreetMap, font, dan foto memerlukan koneksi internet. Tanpa koneksi, konten utama tetap tersedia, sementara peta/foto eksternal mungkin tidak tampil.
+- Peta Leaflet/OpenStreetMap dan font memerlukan koneksi internet. Sebanyak 56 foto sumber disimpan lokal di `assets/images/` dengan metadata atribusi/lisensi pada data destinasi. Destinasi tanpa foto sumber memakai placeholder lokal.
 
 ## Fitur
 
-- 30+ destinasi Jawa Timur dengan kategori, wilayah, deskripsi, koordinat, rating, serta referensi harga.
+- 104 destinasi Jawa Timur dengan ID asli, nama, kategori, kabupaten/kota, harga, rating, ulasan, deskripsi, fasilitas, access score, koordinat, serta metadata foto jika tersedia.
 - Cari, filter kategori, dan pengurutan destinasi.
 - Detail destinasi, rating pengguna, profil, minat, dan preferensi tersimpan melalui Local Storage.
-- Rekomendasi Content-Based menggunakan TF-IDF dan cosine similarity. Fitur kata berasal dari nama, lokasi, kategori, tag, dan deskripsi.
-- Collaborative Filtering berbasis tetangga pengguna dari interaksi contoh di `js/recommendation.js`; kemiripan dihitung dari rating pada destinasi yang sama. Nilai contoh hanya untuk demonstrasi, bukan hasil penelitian.
+- Rekomendasi Content-Based menggunakan TF-IDF dan cosine similarity. Fitur kata berasal dari nama, lokasi, kategori, tag, deskripsi, fasilitas, dan akses.
+- Collaborative Filtering berbasis tetangga pengguna dari interaksi contoh di `js/recommendation.js`; ID contoh dipetakan ke ID destinasi sumber yang tersedia. Nilai contoh hanya untuk demonstrasi, bukan hasil penelitian.
 - Skor hybrid menggabungkan CBF 65% dan CF 35% setelah ada rating pengguna; tanpa rating, urutan memakai CBF.
 - Peta Leaflet dengan tile OpenStreetMap dan marker destinasi.
 
@@ -37,4 +37,4 @@ assets/images/
 README.md
 ```
 
-Foto saat ini dimuat dari Unsplash Source URL. Folder `assets/images/` disediakan untuk foto lokal jika ingin mengganti foto eksternal dan membuat gambar tersedia offline.
+Data hasil migrasi memiliki 6 kategori dan mencakup data sumber, termasuk nilai kosong dan penanda kualitas, tanpa mengisi atribut yang tidak tersedia.

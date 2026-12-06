@@ -1,1 +1,1 @@
-Folder ini disediakan untuk foto destinasi lokal. Saat ini kartu menggunakan foto Unsplash yang ditentukan melalui ID foto di `js/data.js`; ubah URL sumber pada `js/app.js` bila ingin memakai file lokal.
+Foto lokal yang tersedia dari project sumber disimpan di folder ini. Metadata sumber, fotografer, lisensi, dan atribusi berada pada properti `photo` di `js/data.js`. Foto yang tidak tersedia memakai `no-image.svg` dan tidak dipasangkan dengan foto destinasi lain.

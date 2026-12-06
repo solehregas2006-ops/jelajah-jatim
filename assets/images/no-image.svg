@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Foto belum tersedia</title>
+  <desc id="desc">Ilustrasi lanskap sederhana sebagai pengganti foto yang tidak ada pada sumber data.</desc>
+  <rect width="1200" height="675" fill="#e7eee1"/>
+  <circle cx="900" cy="165" r="72" fill="#d0dfbd"/>
+  <path d="M0 490 280 255l210 180 190-150 270 210 130-105 120 100v185H0z" fill="#b8cba6"/>
+  <path d="m0 545 235-145 170 122 215-170 265 190 147-92 168 106v119H0z" fill="#7e9c68"/>
+  <text x="600" y="615" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#40583b">Foto belum tersedia pada dataset sumber</text>
+</svg>
