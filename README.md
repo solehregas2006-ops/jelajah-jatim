@@ -1,45 +1,50 @@
-# Jelajah Jatim
+﻿# Jelajah Jatim
 
-Website katalog dan rekomendasi wisata Jawa Timur berbasis HTML, CSS, dan JavaScript murni. Tidak membutuhkan backend atau API key. Dataset berisi 104 destinasi dari `dataset_hasil/final/wisata_final.csv` pada project Big Data lama; ID serta atribut sumber dipertahankan pada properti `source` di setiap entri `js/data.js`. Rating Puncak B29 yang tidak valid dipertahankan sebagai data sumber dan tidak ditampilkan sebagai rating katalog.
+Katalog dan rekomendasi destinasi wisata Jawa Timur berbasis HTML, CSS, dan JavaScript untuk hosting statis GitHub Pages. Tidak memakai backend atau API key berbayar.
+
+## Dataset
+
+`js/data.js` memuat 179 destinasi: 104 record lama dengan ID 1–104 yang dipertahankan, ditambah 75 record dari `data-sumber/wisata jatim akhir2.csv` dengan ID 105–179. Tiga baris CSV yang pencocokannya ambigu tidak dimasukkan. Untuk 28 destinasi yang cocok, atribut lama tetap disimpan; observasi rating CSV dicatat terpisah dalam `aggregateRating` dan `catalogRatingObservations`.
+
+Atribut yang memang tidak ada dalam CSV (misalnya harga, deskripsi, fasilitas, jam, durasi, access score, dan koordinat) dibiarkan `null`/kosong serta ditandai parsial. Koordinat 75 tambahan belum berhasil diverifikasi dan karena itu belum memiliki marker peta. Rating agregat CSV ditampilkan terpisah dari rating pribadi Local Storage; sumber CSV tidak mencantumkan tanggal pengambilan, jadi nilainya bukan jaminan rating terkini.
+
+## Foto
+
+Foto katalog lokal tercatat pada `data/photo-manifest.json`. Ada **91 foto lokal** dari 179 destinasi saat paket ini disusun: 56 foto yang sudah ada dan 35 foto Commons baru. Foto Commons menyimpan sumber, fotografer, lisensi, dan atribusi pada record destinasi; salinan disimpan sebagai WebP 1200×675. **88 destinasi masih memakai placeholder** dan dicatat `needs_manual_search` di manifest karena hasil yang tersisa belum cukup meyakinkan atau dibatasi respons Wikimedia. Jangan menganggap placeholder sebagai foto destinasi.
 
 ## Menjalankan
 
-- Cara termudah: buka `index.html` langsung di browser.
-- Untuk pengalaman lokal yang lebih konsisten, jalankan server statis (misalnya ekstensi Live Server di VS Code), lalu buka alamat lokal yang diberikan.
-- Peta Leaflet/OpenStreetMap dan font memerlukan koneksi internet. Sebanyak 56 foto sumber disimpan lokal di `assets/images/` dengan metadata atribusi/lisensi pada data destinasi. Destinasi tanpa foto sumber memakai placeholder lokal.
+- Buka `index.html` langsung untuk katalog dan pencarian.
+- Untuk memuat `data/interactions.json` dan peta dengan konsisten, jalankan situs melalui server statis lokal (misalnya ekstensi Live Server di VS Code). GitHub Pages menyediakan HTTPS dan mendukung pemuatan JSON.
+- Peta memakai Leaflet dari CDN dan tile OpenStreetMap, jadi membutuhkan koneksi internet. Font juga dimuat dari Google Fonts.
 
-## Fitur
+## Rekomendasi
 
-- 104 destinasi Jawa Timur dengan ID asli, nama, kategori, kabupaten/kota, harga, rating, ulasan, deskripsi, fasilitas, access score, koordinat, serta metadata foto jika tersedia.
-- Cari, filter kategori, dan pengurutan destinasi.
-- Registrasi/login lokal dengan validasi dan sesi persisten di Local Storage. Kata sandi disimpan sebagai hash PBKDF2 bersalt, tetapi akun browser ini bukan sistem autentikasi yang aman.
-- Profil pengguna dapat diedit, termasuk nama, username, email, avatar bawaan, serta preferensi.
-- Rating 1–5 dengan alasan dan komentar dapat dikirim, diedit, dan dihapus; riwayat mencatat foto, rating, komentar, serta tanggal.
-- Akun, profil, avatar, preferensi, dan rating hanya tersimpan pada browser/perangkat masing-masing. Data tidak tersinkronisasi antarperangkat dan tidak dikirim ke server.
-- Rekomendasi Content-Based menggunakan TF-IDF dan cosine similarity. Fitur kata berasal dari nama, lokasi, kategori, tag, deskripsi, fasilitas, dan akses.
-- Collaborative Filtering berbasis tetangga pengguna dari interaksi contoh di `js/recommendation.js`; ID contoh dipetakan ke ID destinasi sumber yang tersedia. Nilai contoh hanya untuk demonstrasi, bukan hasil penelitian.
-- Skor hybrid menggabungkan CBF 65% dan CF 35% setelah ada rating positif. Rating 1–2 memberi penalti kemiripan konten, rating 3 netral, dan destinasi yang telah dinilai disembunyikan dari urutan rekomendasi personal (tetap tersedia pada Semua destinasi).
-- Peta Leaflet dengan tile OpenStreetMap dan marker destinasi.
+- CBF: TF-IDF (term frequency logaritmik × smoothed inverse document frequency) dan cosine similarity atas nama, kategori, lokasi, deskripsi, fasilitas, serta tag. Kemiripan akses numerik digabungkan sebesar 10% bila kedua destinasi mempunyai `accessScore`. Preferensi dan rating pengguna ikut memberi sinyal; rating 4–5 positif, 1–2 negatif, dan 3 netral.
+- Item-CF: cosine similarity antar-item dari deviasi rating terhadap nilai netral 3, hanya memakai pasangan dengan sedikitnya 2 co-rater. CF aktif hanya ketika ada minimal 5 pengguna, 20 rating valid, dan pasangan item yang lolos. `data/interactions.json` berisi 8 pengguna simulasi/29 interaksi contoh; ini **bukan** rating wisatawan nyata.
+- Hybrid: bobot dasar CBF 60% dan CF 40%; kontribusi CF disusutkan oleh jumlah riwayat pribadi dan kematangan data contoh. Skor yang tidak tersedia tidak dianggap nol. Rating agregat menjadi komponen ranking 15% setelah Bayesian smoothing dengan prior rerata katalog dan median jumlah ulasan; bila datanya tak tersedia, komponen tersebut dilewati.
+- “Rekomendasi Berdasarkan Rating Terakhirmu” dipicu rating terbaru. Rating tinggi mengangkat kategori/konten serupa; rating rendah memberi penalti pada kemiripan berlebih; rating 3 bersifat netral. Semua destinasi yang pernah dinilai dan pemicu dikecualikan dari personal recommendation.
 
-> Jangan gunakan ulang kata sandi penting. Local Storage dapat dibaca atau diubah oleh orang yang memakai browser/perangkat tersebut; login ini hanya untuk pengalaman lokal, bukan perlindungan akun sungguhan.
+Interaksi CF hanyalah data demonstrasi statis. Akun, avatar, preferensi, dan rating yang dibuat pengguna hanya tersimpan pada Local Storage browser/perangkat tersebut, tidak tersinkronisasi ke pengguna lain atau perangkat lain. Login Local Storage bukan autentikasi aman dan data CF tidak berubah dari rating pengguna situs.
 
-## Menerbitkan lewat GitHub Pages
+## Menerbitkan di GitHub Pages
 
-1. Buat repository GitHub dan unggah seluruh isi folder ini ke branch `main`.
-2. Buka **Settings → Pages** pada repository.
-3. Pada **Build and deployment**, pilih **Deploy from a branch**, branch `main`, folder `/(root)`, lalu **Save**.
-4. Tunggu proses publikasi selesai dan buka URL yang ditampilkan GitHub Pages. Path CSS/JavaScript pada website sudah relatif sehingga dapat digunakan pada project Pages.
+1. Unggah isi repository ini ke branch `main`.
+2. Buka **Settings → Pages**.
+3. Pilih **Deploy from a branch**, branch `main`, folder `/(root)`, lalu simpan.
+4. Buka URL Pages yang ditampilkan GitHub. Path aset situs menggunakan path relatif.
 
-## Struktur
+## Berkas utama
 
 ```text
 index.html
 css/style.css
+css/account.css
 js/data.js
 js/app.js
 js/recommendation.js
+data/interactions.json
+data/photo-manifest.json
 assets/images/
 README.md
 ```
-
-Data hasil migrasi memiliki 6 kategori dan mencakup data sumber, termasuk nilai kosong dan penanda kualitas, tanpa mengisi atribut yang tidak tersedia.

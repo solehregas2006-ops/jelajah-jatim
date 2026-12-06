@@ -1,0 +1,2690 @@
+{
+  "generatedAt": "2026-12-06",
+  "counts": {
+    "total": 179,
+    "localPhotos": 91,
+    "preexistingLocal": 56,
+    "commonsDownloaded": 35,
+    "manualSearch": 88
+  },
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Makam Syaikhona Kholil",
+      "city": "Kab. Bangkalan",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-1.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMAKAM_SYAIKHONA_KHOLIL.jpg",
+      "photographer": "Lukjsly",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Lukjsly, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 2,
+      "name": "Mercusuar Sembilangan",
+      "city": "Kab. Bangkalan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-2.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercusuar_Sembilangan_Bangkalan_01.jpg",
+      "photographer": "Arsha Fathan",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Mercusuar Bangkalan ? foto: Arsha Fathan. Foto mercusuar di Sembilangan, Bangkalan. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Mercusuar_Sembilangan_Bangkalan_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+    },
+    {
+      "id": 3,
+      "name": "Kawah Ijen",
+      "city": "Kab. Banyuwangi",
+      "status": "existing_local",
+      "file": "assets/images/catalog-3.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kawah_Ijen,_Java,_Indonesia,_20220821_0609_9719.jpg",
+      "photographer": "Jakub Ha?un",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Kawah Ijen ? foto: Jakub Ha?un; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Kawah_Ijen,_Java,_Indonesia,_20220821_0609_9719.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 4,
+      "name": "Pantai Pulau Merah",
+      "city": "Kab. Banyuwangi",
+      "status": "existing_local",
+      "file": "assets/images/catalog-4.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Pulau_Merah_Banyuwangi.jpg",
+      "photographer": "Clarence 2004",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Pantai Pulau Merah ? foto Clarence 2004; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan dipertahankan di bawah CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Pulau_Merah_Banyuwangi.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "id": 5,
+      "name": "Taman Nasional Alas Purwo",
+      "city": "Kab. Banyuwangi",
+      "status": "existing_local",
+      "file": "assets/images/catalog-5.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taman_Nasional_Alas_Purwo.jpg",
+      "photographer": "Triy.purnama",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Taman Nasional Alas Purwo ? foto Triy.purnama; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan dipertahankan di bawah CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Taman_Nasional_Alas_Purwo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "id": 6,
+      "name": "Candi Penataran",
+      "city": "Kab. Blitar",
+      "status": "existing_local",
+      "file": "assets/images/catalog-6.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangunan_Utama_Candi_Penataran_di_Blitar.jpg",
+      "photographer": "Pandu Aji Wirawan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Candi Penataran ? foto: Pandu Aji Wirawan. Foto bangunan utama Candi Penataran. Diubah ukuran/dipotong ke 1200?675 WebP; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Bangunan_Utama_Candi_Penataran_di_Blitar.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 7,
+      "name": "Pantai Tambakrejo",
+      "city": "Kab. Blitar",
+      "status": "existing_local",
+      "file": "assets/images/catalog-7.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Tambakrejo_Blitar.jpg",
+      "photographer": "Yovi Prasetyo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Pantai Tambakrejo ? foto Yovi Prasetyo; CC BY-SA 4.0. Diubah ukuran dan diproses ke WebP 1200?675; turunan BY-SA tetap di bawah CC BY-SA 4.0 jika berlaku. Sumber https://commons.wikimedia.org/wiki/File:Pantai_Tambakrejo_Blitar.jpg; lisensi https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 8,
+      "name": "Pantai Serang",
+      "city": "Kab. Blitar",
+      "status": "existing_local",
+      "file": "assets/images/catalog-8.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serang,_Panggungrejo,_Blitar,_East_Java,_Indonesia_-_panoramio.jpg",
+      "photographer": "GusJuned",
+      "license": "CC BY-SA 3.0 Unported",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Pantai Serang ? foto GusJuned; CC BY-SA 3.0 Unported. Sumber: https://commons.wikimedia.org/wiki/File:Serang,_Panggungrejo,_Blitar,_East_Java,_Indonesia_-_panoramio.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 9,
+      "name": "Kayangan Api",
+      "city": "Kab. Bojonegoro",
+      "status": "existing_local",
+      "file": "assets/images/catalog-9.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kayangan_Api_Bojonegoro2.jpg",
+      "photographer": "Government of Bojonegoro",
+      "license": "Public domain (Indonesian government work)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
+      "attribution": "Foto Pemerintah Kabupaten Bojonegoro; karya pemerintah Indonesia berstatus domain publik. Diolah menjadi WebP 1200x675."
+    },
+    {
+      "id": 10,
+      "name": "Waduk Pacal",
+      "city": "Kab. Bojonegoro",
+      "status": "existing_local",
+      "file": "assets/images/catalog-10.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waduk_Pacal_Bojonegoro.jpg",
+      "photographer": "Government of Bojonegoro, Indonesia",
+      "license": "Public domain (Indonesian government work)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
+      "attribution": "Waduk Pacal ? foto Government of Bojonegoro, Indonesia; Public domain (Indonesian government work). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Waduk_Pacal_Bojonegoro.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia."
+    },
+    {
+      "id": 11,
+      "name": "Taman Rajekwesi",
+      "city": "Kab. Bojonegoro",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 12,
+      "name": "Kawah Wurung",
+      "city": "Kab. Bondowoso",
+      "status": "existing_local",
+      "file": "assets/images/catalog-12.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kawah_Wurung_Bondowoso.jpg",
+      "photographer": "Rezamega13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Kawah Wurung ? foto Rezamega13; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Kawah_Wurung_Bondowoso.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "id": 13,
+      "name": "Air Panas Blawan",
+      "city": "Kab. Bondowoso",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 14,
+      "name": "Makam Sunan Giri",
+      "city": "Kab. Gresik",
+      "status": "existing_local",
+      "file": "assets/images/catalog-14.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makam_Sunan_Giri_Gapura_Undakan_Pertama.jpg",
+      "photographer": "Adhi Kurniawan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Foto gerbang kompleks Makam Sunan Giri; Adhi Kurniawan; CC BY-SA 4.0. Diolah menjadi WebP 1200x675."
+    },
+    {
+      "id": 15,
+      "name": "Makam Maulana Malik Ibrahim",
+      "city": "Kab. Gresik",
+      "status": "existing_local",
+      "file": "assets/images/catalog-15.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makam_Maulana_Malik_Ibrahim_Tomb_Complex.jpg",
+      "photographer": "Regency Government of Gresik",
+      "license": "Public domain (dedicated by author)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Makam Maulana Malik Ibrahim ? foto Regency Government of Gresik; Public domain (dedicated by author). Sumber: https://commons.wikimedia.org/wiki/File:Makam_Maulana_Malik_Ibrahim_Tomb_Complex.jpg; lisensi: https://creativecommons.org/publicdomain/mark/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+    },
+    {
+      "id": 16,
+      "name": "Bukit Jamur",
+      "city": "Kab. Gresik",
+      "status": "existing_local",
+      "file": "assets/images/catalog-16.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_dibukit_jamur.jpg",
+      "photographer": "Rizaldby",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Formasi batu kapur berbentuk jamur di Bungah, Gresik; Rizaldby; CC BY-SA 4.0. Dipotong, sedikit dinaikkan kecerahannya, dan diubah menjadi WebP 1200x675."
+    },
+    {
+      "id": 17,
+      "name": "Pantai Papuma",
+      "city": "Kab. Jember",
+      "status": "existing_local",
+      "file": "assets/images/catalog-17.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Papuma_Jember.jpg",
+      "photographer": "Aku cewe",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Pantai Papuma Jember; Aku cewe; CC0 1.0. Cropped/resized to 1200x675 WebP."
+    },
+    {
+      "id": 18,
+      "name": "Pantai Watu Ulo",
+      "city": "Kab. Jember",
+      "status": "existing_local",
+      "file": "assets/images/catalog-18.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Watu_Ulo_Jember.jpg",
+      "photographer": "Ardhan Febriansyah",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Pantai Watu Ulo ? foto Ardhan Febriansyah; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Watu_Ulo_Jember.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 19,
+      "name": "Air Terjun Tancak Kembar",
+      "city": "Kab. Jember",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 20,
+      "name": "Makam Gus Dur (Tebuireng)",
+      "city": "Kab. Jombang",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 21,
+      "name": "Candi Arimbi",
+      "city": "Kab. Jombang",
+      "status": "existing_local",
+      "file": "assets/images/catalog-21.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candi_Rimbi_%281%29.jpg",
+      "photographer": "Imam Khairul Annas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Candi Rimbi ? foto: Imam Khairul Annas. Foto Candi Rimbi, Pulosari, Bareng, Jombang. Diubah ukuran/dipotong ke 1200?675 WebP; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Rimbi_%281%29.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 22,
+      "name": "Simpang Lima Gumul",
+      "city": "Kab. Kediri",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 23,
+      "name": "Gunung Kelud",
+      "city": "Kab. Kediri",
+      "status": "existing_local",
+      "file": "assets/images/catalog-23.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Kelud.jpg",
+      "photographer": "Hana Makara",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Gunung Kelud ? foto Hana Makara; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Gunung_Kelud.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "id": 24,
+      "name": "Candi Surowono",
+      "city": "Kab. Kediri",
+      "status": "existing_local",
+      "file": "assets/images/catalog-24.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candi_Surowono1.jpg",
+      "photographer": "Ministry of Education and Culture of Indonesia",
+      "license": "Public domain (Government of Indonesia; Article 43, Law 28/2014)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-IDGov",
+      "attribution": "Candi Surowono; source image by Ministry of Education and Culture of Indonesia via kebudayaan.kemdikbud.go.id. Public domain in Indonesia; cropped/resized to 1200x675 WebP."
+    },
+    {
+      "id": 25,
+      "name": "Wisata Bahari Lamongan",
+      "city": "Kab. Lamongan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 26,
+      "name": "Maharani Zoo dan Goa",
+      "city": "Kab. Lamongan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 27,
+      "name": "Makam Sunan Drajat",
+      "city": "Kab. Lamongan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-27.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makam_Sunan_Drajat.jpg",
+      "photographer": "Government of Lamongan",
+      "license": "Public domain (Indonesian government work)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
+      "attribution": "Makam Sunan Drajat & Museum ? foto: Government of Lamongan. Foto kompleks Makam Sunan Drajat dari sumber Pemerintah Lamongan. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Makam_Sunan_Drajat.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+    },
+    {
+      "id": 28,
+      "name": "Air Terjun Tumpak Sewu",
+      "city": "Kab. Lumajang",
+      "status": "existing_local",
+      "file": "assets/images/catalog-28.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tumpak_Sewu.jpg",
+      "photographer": "Chamomils18",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Tumpak Sewu Waterfall in Lumajang; Chamomils18; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+    },
+    {
+      "id": 29,
+      "name": "Puncak B29",
+      "city": "Kab. Lumajang",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-29.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APuncak_B29_View.jpg",
+      "photographer": "Apundung",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Apundung, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 30,
+      "name": "Monumen Kresek",
+      "city": "Kab. Madiun",
+      "status": "existing_local",
+      "file": "assets/images/catalog-30.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monumen_Kresek_Madiun.jpg",
+      "photographer": "Pengadilan Negeri Madiun",
+      "license": "Public domain (Indonesian government work)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
+      "attribution": "Monumen Kresek ? foto Pengadilan Negeri Madiun; Public domain (Indonesian government work). Diubah ukuran dan diproses ke WebP 1200?675; turunan BY-SA tetap di bawah CC BY-SA 4.0 jika berlaku. Sumber https://commons.wikimedia.org/wiki/File:Monumen_Kresek_Madiun.jpg; lisensi https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+    },
+    {
+      "id": 31,
+      "name": "Waduk Widas",
+      "city": "Kab. Madiun",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 32,
+      "name": "Telaga Sarangan",
+      "city": "Kab. Magetan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-32.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telaga_Sarangan,_Magetan.jpg",
+      "photographer": "Raflinoer32",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Telaga Sarangan, Magetan; Raflinoer32; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+    },
+    {
+      "id": 33,
+      "name": "Cemoro Sewu",
+      "city": "Kab. Magetan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-33.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cemoro_Sewu_Gunung_Lawu.jpg",
+      "photographer": "farhanjourney",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Cemoro Sewu ? foto farhanjourney; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Cemoro_Sewu_Gunung_Lawu.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 34,
+      "name": "Telaga Wahyu",
+      "city": "Kab. Magetan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 35,
+      "name": "Pantai Balekambang",
+      "city": "Kab. Malang",
+      "status": "existing_local",
+      "file": "assets/images/catalog-35.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wisata-pantai-balekambang.jpg",
+      "photographer": "Bolaruwet",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Pantai Balekambang, Kab. Malang; Bolaruwet; CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675."
+    },
+    {
+      "id": 36,
+      "name": "Pantai Tiga Warna",
+      "city": "Kab. Malang",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 37,
+      "name": "Coban Rondo",
+      "city": "Kab. Malang",
+      "status": "existing_local",
+      "file": "assets/images/catalog-37.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coban_Rondo_2021.jpg",
+      "photographer": "NFarras (Naufal Farras)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Coban Rondo, Kab. Malang; NFarras (Naufal Farras); CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675."
+    },
+    {
+      "id": 38,
+      "name": "Candi Singosari",
+      "city": "Kab. Malang",
+      "status": "existing_local",
+      "file": "assets/images/catalog-38.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candi_Singasari_02_20251124.jpg",
+      "photographer": "Anyawakuwaku",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Candi Singosari ? foto Anyawakuwaku; CC BY 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Singasari_02_20251124.jpg; lisensi: https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": 39,
+      "name": "Candi Bajang Ratu",
+      "city": "Kab. Mojokerto",
+      "status": "existing_local",
+      "file": "assets/images/catalog-39.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candi_Bajang_Ratu_Mojokerto.jpg",
+      "photographer": "Ivuvisual",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Candi Bajang Ratu ? foto Ivuvisual; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Bajang_Ratu_Mojokerto.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "id": 40,
+      "name": "Museum Majapahit",
+      "city": "Kab. Mojokerto",
+      "status": "existing_local",
+      "file": "assets/images/catalog-40.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trowulan_Museum_3.jpg",
+      "photographer": "Gunawan Kartapranata",
+      "license": "CC BY-SA 3.0 Unported",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Museum Majapahit ? foto Gunawan Kartapranata; CC BY-SA 3.0 Unported. Sumber: https://commons.wikimedia.org/wiki/File:Trowulan_Museum_3.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 41,
+      "name": "Pemandian Air Panas Padusan",
+      "city": "Kab. Mojokerto",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 42,
+      "name": "Air Terjun Sedudo",
+      "city": "Kab. Nganjuk",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 43,
+      "name": "Candi Lor",
+      "city": "Kab. Nganjuk",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 44,
+      "name": "Benteng Van den Bosch",
+      "city": "Kab. Ngawi",
+      "status": "existing_local",
+      "file": "assets/images/catalog-44.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benteng_Pendem_%28Van_Den_Bosch%29,_Ngawi.jpg",
+      "photographer": "Government of Ngawi Regency",
+      "license": "Public domain (Indonesian government work)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
+      "attribution": "Benteng Van Den Bosch (Benteng Pendem) ? foto: Government of Ngawi Regency. Foto gerbang Benteng Van den Bosch di Ngawi. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Benteng_Pendem_%28Van_Den_Bosch%29,_Ngawi.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+    },
+    {
+      "id": 45,
+      "name": "Museum Trinil",
+      "city": "Kab. Ngawi",
+      "status": "existing_local",
+      "file": "assets/images/catalog-45.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patung_Gajah_di_Museum_Trinil,_Ngawi.jpg",
+      "photographer": "Government of Ngawi Regency",
+      "license": "Public domain (Indonesian government work)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
+      "attribution": "Foto koleksi luar Museum Trinil; Pemerintah Kabupaten Ngawi; domain publik. Diolah WebP 1200x675."
+    },
+    {
+      "id": 46,
+      "name": "Goa Gong",
+      "city": "Kab. Pacitan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-46.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gua_Gong_Pacitan.jpg",
+      "photographer": "Government of Pacitan, Indonesia",
+      "license": "Public domain (Indonesian government work)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-IDGov",
+      "attribution": "Foto interior Goa Gong dari situs Dinas Pariwisata Pacitan; domain publik sebagai karya pemerintah. Diolah menjadi WebP 1200x675."
+    },
+    {
+      "id": 47,
+      "name": "Pantai Klayar",
+      "city": "Kab. Pacitan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-47.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Klayar_Pacitan.jpg",
+      "photographer": "Noer Fitria Putra Setyono",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Pantai Klayar ? foto Noer Fitria Putra Setyono; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Klayar_Pacitan.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 48,
+      "name": "Pantai Teleng Ria",
+      "city": "Kab. Pacitan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-48.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Teleng_Ria,_Pacitan,_Jawa_Timur.jpg",
+      "photographer": "Stella Nostra G. A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Pantai Teleng Ria ? foto Stella Nostra G. A; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Teleng_Ria,_Pacitan,_Jawa_Timur.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 49,
+      "name": "Pantai Talang Siring",
+      "city": "Kab. Pamekasan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-49.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wisata_Pantai_Talang_Siring_Pamekasan.jpg",
+      "photographer": "Alfiyah Rizzy Afdiquni",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Pantai Talang Siring, Pamekasan; Alfiyah Rizzy Afdiquni; CC BY-SA 4.0. Diolah menjadi WebP 1200x675."
+    },
+    {
+      "id": 50,
+      "name": "Monumen Arek Lancor",
+      "city": "Kab. Pamekasan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-50.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monumen_Arek_Lancor_Pamekasan.jpg",
+      "photographer": "Andika Faris",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Monumen Arek Lancor ? foto Andika Faris; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Monumen_Arek_Lancor_Pamekasan.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 51,
+      "name": "Taman Safari Indonesia II",
+      "city": "Kab. Pasuruan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-51.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singa_Taman_Safari_Prigen.jpg",
+      "photographer": "Ardhan Febriansyah",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Lions at Taman Safari Indonesia II Prigen, Pasuruan; Ardhan Febriansyah; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+    },
+    {
+      "id": 52,
+      "name": "Candi Jawi",
+      "city": "Kab. Pasuruan",
+      "status": "existing_local",
+      "file": "assets/images/catalog-52.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:033_With_Muslim_Students,_Candi_Jawi_(26544601768).jpg",
+      "photographer": "Anandajoti Bhikkhu",
+      "license": "CC BY 2.0 Generic",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution": "Candi Jawi ? foto Anandajoti Bhikkhu; CC BY 2.0 Generic. Sumber: https://commons.wikimedia.org/wiki/File:033_With_Muslim_Students,_Candi_Jawi_(26544601768).jpg; lisensi: https://creativecommons.org/licenses/by/2.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675."
+    },
+    {
+      "id": 53,
+      "name": "Air Terjun Kakek Bodo",
+      "city": "Kab. Pasuruan",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-53.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APintu_masuk_kawasan_wisata_air_terjun_Kakek_Bodo.jpg",
+      "photographer": "Dinas Komunikasi dan Informatika Pemerintah Provinsi Jawa Timur",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "Dinas Komunikasi dan Informatika Pemerintah Provinsi Jawa Timur, Wikimedia Commons, Public domain"
+    },
+    {
+      "id": 54,
+      "name": "Telaga Ngebel",
+      "city": "Kab. Ponorogo",
+      "status": "existing_local",
+      "file": "assets/images/catalog-54.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telaga_ngebel_1.jpg",
+      "photographer": "Akangradhit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Telaga Ngebel ? foto Akangradhit; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Telaga_ngebel_1.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 55,
+      "name": "Masjid Tegalsari",
+      "city": "Kab. Ponorogo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 56,
+      "name": "Air Terjun Pletuk",
+      "city": "Kab. Ponorogo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 57,
+      "name": "Gunung Bromo",
+      "city": "Kab. Probolinggo",
+      "status": "existing_local",
+      "file": "assets/images/catalog-57.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Bromo_sunrise_-_Indonesia.jpg",
+      "photographer": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Gunung Bromo sunrise, sea of sand and Semeru in background; Thomas Fuhrmann; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+    },
+    {
+      "id": 58,
+      "name": "Air Terjun Madakaripura",
+      "city": "Kab. Probolinggo",
+      "status": "existing_local",
+      "file": "assets/images/catalog-58.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Terjun_Madakaripura_Probolinggo.jpg",
+      "photographer": "Yyp1607",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Air Terjun Madakaripura ? foto Yyp1607; CC BY-SA 4.0. Diubah ke WebP 1200?675 dengan crop atau canvas blur untuk mempertahankan komposisi; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Air_Terjun_Madakaripura_Probolinggo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "id": 59,
+      "name": "Pantai Bentar",
+      "city": "Kab. Probolinggo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 60,
+      "name": "Pantai Camplong",
+      "city": "Kab. Sampang",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-60.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Camplong_-_panoramio.jpg",
+      "photographer": "Vebra",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Vebra, Wikimedia Commons, CC BY 3.0"
+    },
+    {
+      "id": 61,
+      "name": "Air Terjun Toroan",
+      "city": "Kab. Sampang",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-61.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAir_Terjun_Toroan_Sampang_Madura_01.jpg",
+      "photographer": "Arsha Fathan",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Arsha Fathan, Wikimedia Commons, CC0"
+    },
+    {
+      "id": 62,
+      "name": "Hutan Kera Nepa",
+      "city": "Kab. Sampang",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-62.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHUTAN_KERA_NEPA_BANYUATES_SAMPANG_-_panoramio.jpg",
+      "photographer": "Syafii muhammad muni…",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Syafii muhammad muni…, Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": 63,
+      "name": "Candi Pari",
+      "city": "Kab. Sidoarjo",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-63.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACandi_Pari_1.jpg",
+      "photographer": "Gunawan Kartapranata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Gunawan Kartapranata, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 64,
+      "name": "Museum Mpu Tantular",
+      "city": "Kab. Sidoarjo",
+      "status": "existing_local",
+      "file": "assets/images/catalog-64.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mpu_Tantular_Museum.jpg",
+      "photographer": "Gunawan Kartapranata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Museum Mpu Tantular ? foto: Gunawan Kartapranata; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Mpu_Tantular_Museum.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 65,
+      "name": "Kampung Batik Jetis",
+      "city": "Kab. Sidoarjo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 66,
+      "name": "Taman Nasional Baluran",
+      "city": "Kab. Situbondo",
+      "status": "existing_local",
+      "file": "assets/images/catalog-66.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180529_taman_nasional_Baluran.jpg",
+      "photographer": "Lasthib",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Taman Nasional Baluran ? foto Lasthib; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:20180529_taman_nasional_Baluran.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 67,
+      "name": "Pantai Pasir Putih Situbondo",
+      "city": "Kab. Situbondo",
+      "status": "existing_local",
+      "file": "assets/images/catalog-67.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_in_Pasir_Putih,_Situbondo,_East_Java,_Indonesia.jpg",
+      "photographer": "Benni Indo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Pantai Pasir Putih Situbondo; Benni Indo; CC BY-SA 4.0. Diolah menjadi WebP 1200x675."
+    },
+    {
+      "id": 68,
+      "name": "Keraton Sumenep",
+      "city": "Kab. Sumenep",
+      "status": "existing_local",
+      "file": "assets/images/catalog-68.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keraton_Sumenep.jpg",
+      "photographer": "Ivuvisual",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Keraton Sumenep ? foto Ivuvisual; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Keraton_Sumenep.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 69,
+      "name": "Masjid Jamik Sumenep",
+      "city": "Kab. Sumenep",
+      "status": "existing_local",
+      "file": "assets/images/catalog-69.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_Jamik_Sumenep_01.jpg",
+      "photographer": "Arsha Fathan",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Masjid Jamik Sumenep ? foto Arsha Fathan; CC0 1.0 (atribusi sukarela). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Masjid_Jamik_Sumenep_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+    },
+    {
+      "id": 70,
+      "name": "Pantai Lombang",
+      "city": "Kab. Sumenep",
+      "status": "existing_local",
+      "file": "assets/images/catalog-70.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Lombang_01.jpg",
+      "photographer": "Arsha Fathan",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Pantai Lombang ? foto Arsha Fathan; CC0 1.0 (atribusi sukarela). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Lombang_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+    },
+    {
+      "id": 71,
+      "name": "Pantai Prigi",
+      "city": "Kab. Trenggalek",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 72,
+      "name": "Pantai Karanggongso",
+      "city": "Kab. Trenggalek",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-72.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Karanggongso_Trenggalek.jpg",
+      "photographer": "Pike Santoso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Pike Santoso, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 73,
+      "name": "Goa Lowo",
+      "city": "Kab. Trenggalek",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 74,
+      "name": "Goa Akbar",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 75,
+      "name": "Makam Sunan Bonang",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 76,
+      "name": "Pantai Boom Tuban",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 77,
+      "name": "Air Terjun Nglirip",
+      "city": "Kab. Tuban",
+      "status": "existing_local",
+      "file": "assets/images/catalog-77.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Terjun_Nglirip.jpg",
+      "photographer": "PriantoPujiA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Air Terjun Nglirip ? foto PriantoPujiA; CC BY 4.0. Diubah menjadi WebP 1200?675 dengan canvas blur agar komposisi portrait tetap utuh. Sumber: https://commons.wikimedia.org/wiki/File:Air_Terjun_Nglirip.jpg; lisensi: https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": 78,
+      "name": "Pantai Popoh",
+      "city": "Kab. Tulungagung",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 79,
+      "name": "Pantai Sine",
+      "city": "Kab. Tulungagung",
+      "status": "existing_local",
+      "file": "assets/images/catalog-79.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sine_beach,_Tulungagung_july_2026.jpg",
+      "photographer": "Xyebl",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Pantai Sine, Tulungagung; Xyebl; CC BY 4.0. Diolah menjadi WebP 1200x675."
+    },
+    {
+      "id": 80,
+      "name": "Candi Gayatri",
+      "city": "Kab. Tulungagung",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 81,
+      "name": "Jatim Park 2",
+      "city": "Kota Batu",
+      "status": "existing_local",
+      "file": "assets/images/catalog-81.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batu_Secret_Zoo.jpg",
+      "photographer": "Jfkjaya",
+      "license": "CC BY-SA 3.0 Unported",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Jawa Timur Park 2 (Batu Secret Zoo & Museum Satwa) ? foto Jfkjaya; CC BY-SA 3.0 Unported. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Batu_Secret_Zoo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "id": 82,
+      "name": "Museum Angkut",
+      "city": "Kota Batu",
+      "status": "existing_local",
+      "file": "assets/images/catalog-82.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_angkut.jpg",
+      "photographer": "Fathiyara95",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Museum Angkut ? foto Fathiyara95; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Museum_angkut.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "id": 83,
+      "name": "Selecta",
+      "city": "Kota Batu",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-83.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASelecta_-_panoramio_(1).jpg",
+      "photographer": "Syafii muhammad muni…",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Syafii muhammad muni…, Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": 84,
+      "name": "Coban Talun",
+      "city": "Kota Batu",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 85,
+      "name": "Makam Bung Karno",
+      "city": "Kota Blitar",
+      "status": "existing_local",
+      "file": "assets/images/catalog-85.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makam_BUNG_KARNO_(26102477033).jpg",
+      "photographer": "Thank You (25 Millions ) views",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution": "Soekarno Tomb, Blitar; photographer attribution as recorded on Commons; CC BY 2.0. Cropped/resized to 1200x675 WebP."
+    },
+    {
+      "id": 86,
+      "name": "Istana Gebang",
+      "city": "Kota Blitar",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-86.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AISTANA_GEBANG_-_panoramio.jpg",
+      "photographer": "Ferry yulies anezy",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Ferry yulies anezy, Wikimedia Commons, CC BY 3.0"
+    },
+    {
+      "id": 87,
+      "name": "Monumen PETA",
+      "city": "Kota Blitar",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 88,
+      "name": "Goa Selomangleng",
+      "city": "Kota Kediri",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 89,
+      "name": "Taman Sekartaji",
+      "city": "Kota Kediri",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 90,
+      "name": "Museum Airlangga",
+      "city": "Kota Kediri",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 91,
+      "name": "Alun-Alun Kota Madiun",
+      "city": "Kota Madiun",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-91.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAlun-alun_Kota_Madiun-2.jpg",
+      "photographer": "Indonesiagood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Indonesiagood, Wikimedia Commons, CC BY 4.0"
+    },
+    {
+      "id": 92,
+      "name": "Kampung Warna-Warni Jodipan",
+      "city": "Kota Malang",
+      "status": "existing_local",
+      "file": "assets/images/catalog-92.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malang_-_Kampung_Warna-Warni_Jodipan_-_Dec_2024.jpg",
+      "photographer": "Dominic Nelson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Kampung Warna-Warni Jodipan, Kota Malang; Dominic Nelson; CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675."
+    },
+    {
+      "id": 93,
+      "name": "Alun-Alun Tugu",
+      "city": "Kota Malang",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 94,
+      "name": "Museum Brawijaya",
+      "city": "Kota Malang",
+      "status": "existing_local",
+      "file": "assets/images/catalog-94.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_Brawijaya_8.jpg",
+      "photographer": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Museum Brawijaya in Malang; Christophe95; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+    },
+    {
+      "id": 95,
+      "name": "Alun-Alun Kota Mojokerto",
+      "city": "Kota Mojokerto",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 96,
+      "name": "Masjid Agung Al-Anwar Pasuruan",
+      "city": "Kota Pasuruan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 97,
+      "name": "Alun-Alun Kota Pasuruan",
+      "city": "Kota Pasuruan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 98,
+      "name": "Pantai Permata",
+      "city": "Kota Probolinggo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 99,
+      "name": "Hutan Mangrove Kota Probolinggo",
+      "city": "Kota Probolinggo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 100,
+      "name": "Tugu Pahlawan",
+      "city": "Kota Surabaya",
+      "status": "existing_local",
+      "file": "assets/images/catalog-100.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tugu_Pahlawan_4.jpg",
+      "photographer": "Ivuvisual",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Tugu Pahlawan ? foto: Ivuvisual; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Tugu_Pahlawan_4.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+    },
+    {
+      "id": 101,
+      "name": "Kebun Binatang Surabaya",
+      "city": "Kota Surabaya",
+      "status": "existing_local",
+      "file": "assets/images/catalog-101.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beruang_Madu_di_Kebun_Binatang_Surabaya.jpg",
+      "photographer": "Moel81",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Sun bear, one of the Surabaya Zoo collection; Moel81; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+    },
+    {
+      "id": 102,
+      "name": "House of Sampoerna",
+      "city": "Kota Surabaya",
+      "status": "existing_local",
+      "file": "assets/images/catalog-102.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_House_Of_Sampoerna.jpg",
+      "photographer": "Haffata Yahfitu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Interior of House of Sampoerna Museum, Surabaya; Haffata Yahfitu; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+    },
+    {
+      "id": 103,
+      "name": "Kenjeran Park",
+      "city": "Kota Surabaya",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 104,
+      "name": "Masjid Muhammad Cheng Hoo Surabaya",
+      "city": "Kota Surabaya",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 105,
+      "name": "Negeri Atas Angin Bojonegoro",
+      "city": "Kab. Bojonegoro",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 106,
+      "name": "Teksas Wonocolo (Wisata Migas)",
+      "city": "Kab. Bojonegoro",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 107,
+      "name": "Waduk Grobogan",
+      "city": "Kab. Bojonegoro",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 108,
+      "name": "Air Terjun Kedung Maor",
+      "city": "Kab. Bojonegoro",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 109,
+      "name": "Growgoland Water Fun",
+      "city": "Kab. Bojonegoro",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 110,
+      "name": "Taman Lokomotif",
+      "city": "Kab. Bojonegoro",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-110.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATaman_Lokomotif.jpg",
+      "photographer": "Yohanadisetiawanbjn",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Yohanadisetiawanbjn, Wikimedia Commons, CC BY 4.0"
+    },
+    {
+      "id": 111,
+      "name": "Taman Bengawan Solo",
+      "city": "Kab. Bojonegoro",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 112,
+      "name": "Alun-alun Bojonegoro",
+      "city": "Kab. Bojonegoro",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-112.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAlun_Alun_Bojonegoro_02.jpg",
+      "photographer": "Candramawa99",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Candramawa99, Wikimedia Commons, CC BY 4.0"
+    },
+    {
+      "id": 113,
+      "name": "Masjid Agung Darussalam Bojonegoro",
+      "city": "Kab. Bojonegoro",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-113.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMasjid_Agung_Darussalam_Bojonegoro_01.jpg",
+      "photographer": "Candramawa99",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Candramawa99, Wikimedia Commons, CC BY 4.0"
+    },
+    {
+      "id": 114,
+      "name": "Taman Gajah Bolong",
+      "city": "Kab. Bojonegoro",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 115,
+      "name": "Waduk Gondang",
+      "city": "Kab. Lamongan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 116,
+      "name": "Pantai Kutang",
+      "city": "Kab. Lamongan",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-116.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Kutang_Lamongan.jpg",
+      "photographer": "Government of Lamongan, Indonesia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "Government of Lamongan, Indonesia, Wikimedia Commons, Public domain"
+    },
+    {
+      "id": 117,
+      "name": "Makam Sunan Sendang Duwur",
+      "city": "Kab. Lamongan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 118,
+      "name": "Pantai Kelapa Tuban",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 119,
+      "name": "Masjid Agung Tuban",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 120,
+      "name": "Pantai Cemara Tuban",
+      "city": "Kab. Tuban",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-120.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APemandangan_Pantai_Cemara_Tuban-5.jpg",
+      "photographer": "Indonesiagood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Indonesiagood, Wikimedia Commons, CC BY 4.0"
+    },
+    {
+      "id": 121,
+      "name": "Pemandian Air Panas Nganget",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 122,
+      "name": "Pantai Sowan",
+      "city": "Kab. Tuban",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-122.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Sowan_Tuban.jpg",
+      "photographer": "Government of Tuban, Indonesia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "Government of Tuban, Indonesia, Wikimedia Commons, Public domain"
+    },
+    {
+      "id": 123,
+      "name": "Sendang Asmoro",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 124,
+      "name": "Museum Kambang Putih",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 125,
+      "name": "Wisata Silowo Merakurak",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 126,
+      "name": "Jatiwangi Park Tuban",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 127,
+      "name": "Alun-alun Tuban",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 128,
+      "name": "Pantai Remen",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 129,
+      "name": "Pantai Sumur Pawon",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 130,
+      "name": "Pantai Panduri",
+      "city": "Kab. Tuban",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-130.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Panduri.jpg",
+      "photographer": "Sang Notu",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Sang Notu, Wikimedia Commons, CC0"
+    },
+    {
+      "id": 131,
+      "name": "Pantai Semilir",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 132,
+      "name": "Pantai Aladin",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 133,
+      "name": "Pantai Dermaga",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 134,
+      "name": "Goa Nganten",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 135,
+      "name": "Taman Sendang Beron",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 136,
+      "name": "Mata Air Krawak",
+      "city": "Kab. Tuban",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-136.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKrawak_spring%2C_East_Java%2C_Indonesia.jpg",
+      "photographer": "AQIL BAYU JALA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "AQIL BAYU JALA, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 137,
+      "name": "Taman Abirama",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 138,
+      "name": "Goa Ngerong",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 139,
+      "name": "Pantai Surindah",
+      "city": "Kab. Tuban",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 140,
+      "name": "Taman Bungkul",
+      "city": "Kota Surabaya",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-140.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATaman_Bungkul_2016.jpg",
+      "photographer": "consigliere ivan from Bontang, Indonesia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "consigliere ivan from Bontang, Indonesia, Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": 141,
+      "name": "Jawa Timur Park 3 (Dino Park & The Legend Stars)",
+      "city": "Kota Batu",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 142,
+      "name": "Cimory Dairyland Prigen",
+      "city": "Kab. Pasuruan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 143,
+      "name": "Batu Night Spectacular (BNS)",
+      "city": "Kota Batu",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 144,
+      "name": "Alun-Alun Kota Batu",
+      "city": "Kota Batu",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-144.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAlun-alun_kota_Batu.jpg",
+      "photographer": "Muufii",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Muufii, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 145,
+      "name": "Kampung Coklat",
+      "city": "Kab. Blitar",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 146,
+      "name": "Masjid Cheng Hoo Pandaan",
+      "city": "Kab. Pasuruan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 147,
+      "name": "Flora Wisata San Terra de Laponte",
+      "city": "Kab. Malang",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 148,
+      "name": "Surabaya North Quay",
+      "city": "Kota Surabaya",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-148.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASurabaya_North_Quay_-_Tanjung_Perak_at_Night.jpg",
+      "photographer": "consigliere ivan from Bontang, Indonesia",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "consigliere ivan from Bontang, Indonesia, Wikimedia Commons, CC0"
+    },
+    {
+      "id": 149,
+      "name": "Masjid Sunan Ampel & Kawasan Wisata Religi Ampel",
+      "city": "Kota Surabaya",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 150,
+      "name": "Jawa Timur Park 1",
+      "city": "Kota Batu",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 151,
+      "name": "Sumber Maron",
+      "city": "Kab. Malang",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-151.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASumber_Maron_Malang.jpg",
+      "photographer": "Government of Malang",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "Government of Malang, Wikimedia Commons, Public domain"
+    },
+    {
+      "id": 152,
+      "name": "Monumen Kapal Selam (Monkasel)",
+      "city": "Kota Surabaya",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-152.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABagian_Dalam_Monumen_Kapal_Selam_(Monkasel)_Surabaya_5.jpg",
+      "photographer": "Diahasy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Diahasy, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 153,
+      "name": "Kebun Raya Purwodadi",
+      "city": "Kab. Pasuruan",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-153.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKebun_Raya_Purwodadi_(Menara_Pandang_%26_Rumah_Kaca).png",
+      "photographer": "Pinerineks",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Pinerineks, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 154,
+      "name": "The Taman Dayu",
+      "city": "Kab. Pasuruan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 155,
+      "name": "Hawai Waterpark Malang",
+      "city": "Kota Malang",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 156,
+      "name": "BJBR (BeeJay Bakau Resort)",
+      "city": "Kota Probolinggo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 157,
+      "name": "De Djawatan Forest",
+      "city": "Kab. Banyuwangi",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 158,
+      "name": "Taman Rekreasi Sengkaling",
+      "city": "Kab. Malang",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 159,
+      "name": "Taman Prestasi Surabaya",
+      "city": "Kota Surabaya",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 160,
+      "name": "Air Terjun Dlundung",
+      "city": "Kab. Mojokerto",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-160.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAir_Terjun_Dlundung_39.jpg",
+      "photographer": "Alfinlutvianaaa",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Alfinlutvianaaa, Wikimedia Commons, CC0"
+    },
+    {
+      "id": 161,
+      "name": "Batu Ekonomis Park",
+      "city": "Kota Batu",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 162,
+      "name": "Paralayang Gunung Banyak",
+      "city": "Kota Batu",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-162.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABatu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+      "photographer": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA, Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": 163,
+      "name": "Masjid Nasional Al-Akbar Surabaya",
+      "city": "Kota Surabaya",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-163.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMasjid_Nasional_Al-Akbar_Surabaya-2.jpg",
+      "photographer": "Indonesiagood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Indonesiagood, Wikimedia Commons, CC BY 4.0"
+    },
+    {
+      "id": 164,
+      "name": "Pantai Delegan",
+      "city": "Kab. Gresik",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-164.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Delegan.jpg",
+      "photographer": "Henry Trias Puguh Jatmiko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Henry Trias Puguh Jatmiko, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 165,
+      "name": "Pantai Teluk Asmara",
+      "city": "Kab. Malang",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-165.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Beauty_Of_Teluk_Asmara.jpg",
+      "photographer": "Imjo9874",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Imjo9874, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 166,
+      "name": "Ekowisata Mangrove Wonorejo",
+      "city": "Kota Surabaya",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-166.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEkowisata_Mangrove_Wonorejo.jpg",
+      "photographer": "Lasthib",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Lasthib, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 167,
+      "name": "Pemandian Air Panas Cangar",
+      "city": "Kota Batu",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 168,
+      "name": "Kampung Inggris Pare",
+      "city": "Kab. Kediri",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-168.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATulisan_Monumen_Kampung_Inggris%2C_Pare.jpg",
+      "photographer": "Eichii",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Eichii, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 169,
+      "name": "Kebun Bibit Wonorejo",
+      "city": "Kota Surabaya",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 170,
+      "name": "Bromo Hillside",
+      "city": "Kab. Malang",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 171,
+      "name": "Bukit Teletubbies Bromo",
+      "city": "Kab. Probolinggo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 172,
+      "name": "Mojosemi Forest Park",
+      "city": "Kab. Magetan",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 173,
+      "name": "Batu Love Garden (Baloga)",
+      "city": "Kota Batu",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 174,
+      "name": "Desa Wisata Pujon Kidul",
+      "city": "Kab. Malang",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-174.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACAFE_SAWAH_PUJON_KIDUL.jpg",
+      "photographer": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA, Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": 175,
+      "name": "Bukit Jaddih",
+      "city": "Kab. Bangkalan",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-175.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABukit_Jaddih.jpg",
+      "photographer": "Cynthia.veronica",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Cynthia.veronica, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": 176,
+      "name": "Puncak Seruni Point",
+      "city": "Kab. Probolinggo",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 177,
+      "name": "Hutan Bambu Keputih",
+      "city": "Kota Surabaya",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 178,
+      "name": "Srambang Park Ngawi",
+      "city": "Kab. Ngawi",
+      "status": "needs_manual_search",
+      "file": "assets/images/no-image.svg",
+      "sourceUrl": null,
+      "photographer": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": null
+    },
+    {
+      "id": 179,
+      "name": "Kebun Teh Wonosari",
+      "city": "Kab. Malang",
+      "status": "commons_downloaded",
+      "file": "assets/images/catalog-179.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKebun_teh_Wonosari_Malang.jpg",
+      "photographer": "Muufii",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Muufii, Wikimedia Commons, CC BY 4.0"
+    }
+  ],
+  "manualSearch": [
+    {
+      "id": 11,
+      "name": "Taman Rajekwesi",
+      "city": "Kab. Bojonegoro",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 13,
+      "name": "Air Panas Blawan",
+      "city": "Kab. Bondowoso",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 19,
+      "name": "Air Terjun Tancak Kembar",
+      "city": "Kab. Jember",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 20,
+      "name": "Makam Gus Dur (Tebuireng)",
+      "city": "Kab. Jombang",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 22,
+      "name": "Simpang Lima Gumul",
+      "city": "Kab. Kediri",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 25,
+      "name": "Wisata Bahari Lamongan",
+      "city": "Kab. Lamongan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 26,
+      "name": "Maharani Zoo dan Goa",
+      "city": "Kab. Lamongan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 31,
+      "name": "Waduk Widas",
+      "city": "Kab. Madiun",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 34,
+      "name": "Telaga Wahyu",
+      "city": "Kab. Magetan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 36,
+      "name": "Pantai Tiga Warna",
+      "city": "Kab. Malang",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 41,
+      "name": "Pemandian Air Panas Padusan",
+      "city": "Kab. Mojokerto",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 42,
+      "name": "Air Terjun Sedudo",
+      "city": "Kab. Nganjuk",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 43,
+      "name": "Candi Lor",
+      "city": "Kab. Nganjuk",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 55,
+      "name": "Masjid Tegalsari",
+      "city": "Kab. Ponorogo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 56,
+      "name": "Air Terjun Pletuk",
+      "city": "Kab. Ponorogo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 59,
+      "name": "Pantai Bentar",
+      "city": "Kab. Probolinggo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 65,
+      "name": "Kampung Batik Jetis",
+      "city": "Kab. Sidoarjo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 71,
+      "name": "Pantai Prigi",
+      "city": "Kab. Trenggalek",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 73,
+      "name": "Goa Lowo",
+      "city": "Kab. Trenggalek",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 74,
+      "name": "Goa Akbar",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 75,
+      "name": "Makam Sunan Bonang",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 76,
+      "name": "Pantai Boom Tuban",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 78,
+      "name": "Pantai Popoh",
+      "city": "Kab. Tulungagung",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 80,
+      "name": "Candi Gayatri",
+      "city": "Kab. Tulungagung",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 84,
+      "name": "Coban Talun",
+      "city": "Kota Batu",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 87,
+      "name": "Monumen PETA",
+      "city": "Kota Blitar",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 88,
+      "name": "Goa Selomangleng",
+      "city": "Kota Kediri",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 89,
+      "name": "Taman Sekartaji",
+      "city": "Kota Kediri",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 90,
+      "name": "Museum Airlangga",
+      "city": "Kota Kediri",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 93,
+      "name": "Alun-Alun Tugu",
+      "city": "Kota Malang",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 95,
+      "name": "Alun-Alun Kota Mojokerto",
+      "city": "Kota Mojokerto",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 96,
+      "name": "Masjid Agung Al-Anwar Pasuruan",
+      "city": "Kota Pasuruan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 97,
+      "name": "Alun-Alun Kota Pasuruan",
+      "city": "Kota Pasuruan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 98,
+      "name": "Pantai Permata",
+      "city": "Kota Probolinggo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 99,
+      "name": "Hutan Mangrove Kota Probolinggo",
+      "city": "Kota Probolinggo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 103,
+      "name": "Kenjeran Park",
+      "city": "Kota Surabaya",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 104,
+      "name": "Masjid Muhammad Cheng Hoo Surabaya",
+      "city": "Kota Surabaya",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 105,
+      "name": "Negeri Atas Angin Bojonegoro",
+      "city": "Kab. Bojonegoro",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 106,
+      "name": "Teksas Wonocolo (Wisata Migas)",
+      "city": "Kab. Bojonegoro",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 107,
+      "name": "Waduk Grobogan",
+      "city": "Kab. Bojonegoro",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 108,
+      "name": "Air Terjun Kedung Maor",
+      "city": "Kab. Bojonegoro",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 109,
+      "name": "Growgoland Water Fun",
+      "city": "Kab. Bojonegoro",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 111,
+      "name": "Taman Bengawan Solo",
+      "city": "Kab. Bojonegoro",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 114,
+      "name": "Taman Gajah Bolong",
+      "city": "Kab. Bojonegoro",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 115,
+      "name": "Waduk Gondang",
+      "city": "Kab. Lamongan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 117,
+      "name": "Makam Sunan Sendang Duwur",
+      "city": "Kab. Lamongan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 118,
+      "name": "Pantai Kelapa Tuban",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 119,
+      "name": "Masjid Agung Tuban",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 121,
+      "name": "Pemandian Air Panas Nganget",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 123,
+      "name": "Sendang Asmoro",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 124,
+      "name": "Museum Kambang Putih",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 125,
+      "name": "Wisata Silowo Merakurak",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 126,
+      "name": "Jatiwangi Park Tuban",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 127,
+      "name": "Alun-alun Tuban",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 128,
+      "name": "Pantai Remen",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 129,
+      "name": "Pantai Sumur Pawon",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 131,
+      "name": "Pantai Semilir",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 132,
+      "name": "Pantai Aladin",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 133,
+      "name": "Pantai Dermaga",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 134,
+      "name": "Goa Nganten",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 135,
+      "name": "Taman Sendang Beron",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 137,
+      "name": "Taman Abirama",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 138,
+      "name": "Goa Ngerong",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 139,
+      "name": "Pantai Surindah",
+      "city": "Kab. Tuban",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 141,
+      "name": "Jawa Timur Park 3 (Dino Park & The Legend Stars)",
+      "city": "Kota Batu",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 142,
+      "name": "Cimory Dairyland Prigen",
+      "city": "Kab. Pasuruan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 143,
+      "name": "Batu Night Spectacular (BNS)",
+      "city": "Kota Batu",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 145,
+      "name": "Kampung Coklat",
+      "city": "Kab. Blitar",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 146,
+      "name": "Masjid Cheng Hoo Pandaan",
+      "city": "Kab. Pasuruan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 147,
+      "name": "Flora Wisata San Terra de Laponte",
+      "city": "Kab. Malang",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 149,
+      "name": "Masjid Sunan Ampel & Kawasan Wisata Religi Ampel",
+      "city": "Kota Surabaya",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 150,
+      "name": "Jawa Timur Park 1",
+      "city": "Kota Batu",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 154,
+      "name": "The Taman Dayu",
+      "city": "Kab. Pasuruan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 155,
+      "name": "Hawai Waterpark Malang",
+      "city": "Kota Malang",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 156,
+      "name": "BJBR (BeeJay Bakau Resort)",
+      "city": "Kota Probolinggo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 157,
+      "name": "De Djawatan Forest",
+      "city": "Kab. Banyuwangi",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 158,
+      "name": "Taman Rekreasi Sengkaling",
+      "city": "Kab. Malang",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 159,
+      "name": "Taman Prestasi Surabaya",
+      "city": "Kota Surabaya",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 161,
+      "name": "Batu Ekonomis Park",
+      "city": "Kota Batu",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 167,
+      "name": "Pemandian Air Panas Cangar",
+      "city": "Kota Batu",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 169,
+      "name": "Kebun Bibit Wonorejo",
+      "city": "Kota Surabaya",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 170,
+      "name": "Bromo Hillside",
+      "city": "Kab. Malang",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 171,
+      "name": "Bukit Teletubbies Bromo",
+      "city": "Kab. Probolinggo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 172,
+      "name": "Mojosemi Forest Park",
+      "city": "Kab. Magetan",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 173,
+      "name": "Batu Love Garden (Baloga)",
+      "city": "Kota Batu",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 176,
+      "name": "Puncak Seruni Point",
+      "city": "Kab. Probolinggo",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 177,
+      "name": "Hutan Bambu Keputih",
+      "city": "Kota Surabaya",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    },
+    {
+      "id": 178,
+      "name": "Srambang Park Ngawi",
+      "city": "Kab. Ngawi",
+      "reason": "Belum ada foto yang terverifikasi atau hasil Commons yang sesuai; gunakan pencarian manual pada situs resmi/arsip berlisensi."
+    }
+  ]
+}

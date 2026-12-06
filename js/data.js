@@ -1,4 +1,4 @@
-/* Sumber: dataset_hasil/final/wisata_final.csv (104 baris, ID sumber dipertahankan). */
+/* Dataset katalog: 104 record lama dipertahankan, 75 record CSV ditambahkan (3 baris ambigu dikecualikan). */
 window.DESTINATIONS = [
   {
     "id": 1,
@@ -35,8 +35,20 @@ window.DESTINATIONS = [
       "Area Ziarah",
       "ziarah"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-1.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMAKAM_SYAIKHONA_KHOLIL.jpg",
+      "photographer": "Lukjsly",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Lukjsly, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-1.webp",
+      "originalTitle": "File:MAKAM SYAIKHONA KHOLIL.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/MAKAM_SYAIKHONA_KHOLIL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "1",
       "nama_wisata": "Makam Syaikhona Kholil",
@@ -64,7 +76,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 2926,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 2,
@@ -96,14 +116,15 @@ window.DESTINATIONS = [
       "Parkir",
       "Area Foto"
     ],
-    "image": "assets/images/mercusuar-bangkalan.webp",
+    "image": "assets/images/catalog-2.webp",
     "photo": {
-      "file": "mercusuar-bangkalan.webp",
+      "file": "assets/images/catalog-2.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercusuar_Sembilangan_Bangkalan_01.jpg",
       "photographer": "Arsha Fathan",
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "attribution": "Mercusuar Bangkalan ? foto: Arsha Fathan. Foto mercusuar di Sembilangan, Bangkalan. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Mercusuar_Sembilangan_Bangkalan_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+      "attribution": "Mercusuar Bangkalan ? foto: Arsha Fathan. Foto mercusuar di Sembilangan, Bangkalan. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Mercusuar_Sembilangan_Bangkalan_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "2",
@@ -132,6 +153,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 1170,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -171,14 +199,15 @@ window.DESTINATIONS = [
       "Pemandu",
       "danau"
     ],
-    "image": "assets/images/kawah-ijen-banyuwangi.webp",
+    "image": "assets/images/catalog-3.webp",
     "photo": {
-      "file": "kawah-ijen-banyuwangi.webp",
+      "file": "assets/images/catalog-3.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kawah_Ijen,_Java,_Indonesia,_20220821_0609_9719.jpg",
       "photographer": "Jakub Ha?un",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Kawah Ijen ? foto: Jakub Ha?un; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Kawah_Ijen,_Java,_Indonesia,_20220821_0609_9719.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Kawah Ijen ? foto: Jakub Ha?un; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Kawah_Ijen,_Java,_Indonesia,_20220821_0609_9719.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "3",
@@ -207,6 +236,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 5249,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum; kawahijen.id",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -245,14 +281,15 @@ window.DESTINATIONS = [
       "Penyewaan Papan Surfing",
       "Penginapan"
     ],
-    "image": "assets/images/pantai-pulau-merah-banyuwangi.webp",
+    "image": "assets/images/catalog-4.webp",
     "photo": {
-      "file": "pantai-pulau-merah-banyuwangi.webp",
+      "file": "assets/images/catalog-4.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Pulau_Merah_Banyuwangi.jpg",
       "photographer": "Clarence 2004",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Pantai Pulau Merah ? foto Clarence 2004; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan dipertahankan di bawah CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Pulau_Merah_Banyuwangi.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+      "attribution": "Pantai Pulau Merah ? foto Clarence 2004; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan dipertahankan di bawah CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Pulau_Merah_Banyuwangi.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "4",
@@ -281,6 +318,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 14095,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.5,
+        "count": 14087,
+        "source": "Google Maps (17-11-2026); Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.5,
+        "count": 14095,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Banyuwangi",
+      "address": "Sumberagung, Kec. Pesanggaran",
+      "category": "Wisata Bahari",
+      "row": 67,
+      "name": "Pantai Pulau Merah"
     }
   },
   {
@@ -319,14 +384,15 @@ window.DESTINATIONS = [
       "Pemandu",
       "Area Kemah"
     ],
-    "image": "assets/images/taman-nasional-alas-purwo-banyuwangi.webp",
+    "image": "assets/images/catalog-5.webp",
     "photo": {
-      "file": "taman-nasional-alas-purwo-banyuwangi.webp",
+      "file": "assets/images/catalog-5.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taman_Nasional_Alas_Purwo.jpg",
       "photographer": "Triy.purnama",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Taman Nasional Alas Purwo ? foto Triy.purnama; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan dipertahankan di bawah CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Taman_Nasional_Alas_Purwo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+      "attribution": "Taman Nasional Alas Purwo ? foto Triy.purnama; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan dipertahankan di bawah CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Taman_Nasional_Alas_Purwo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "5",
@@ -355,6 +421,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 1422,
+      "source": "Google Maps (17-11-2026); tnalaspurwo.org; Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -395,14 +468,15 @@ window.DESTINATIONS = [
       "Warung",
       "Area Piknik"
     ],
-    "image": "assets/images/candi-penataran-blitar.webp",
+    "image": "assets/images/catalog-6.webp",
     "photo": {
-      "file": "candi-penataran-blitar.webp",
+      "file": "assets/images/catalog-6.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangunan_Utama_Candi_Penataran_di_Blitar.jpg",
       "photographer": "Pandu Aji Wirawan",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Candi Penataran ? foto: Pandu Aji Wirawan. Foto bangunan utama Candi Penataran. Diubah ukuran/dipotong ke 1200?675 WebP; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Bangunan_Utama_Candi_Penataran_di_Blitar.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Candi Penataran ? foto: Pandu Aji Wirawan. Foto bangunan utama Candi Penataran. Diubah ukuran/dipotong ke 1200?675 WebP; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Bangunan_Utama_Candi_Penataran_di_Blitar.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "6",
@@ -431,6 +505,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 7663,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.6,
+        "count": 7658,
+        "source": "Google Maps (17-11-2026); Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.6,
+        "count": 7663,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Blitar",
+      "address": "Penataran, Kec. Nglegok",
+      "category": "Wisata Sejarah",
+      "row": 89,
+      "name": "Candi Penataran"
     }
   },
   {
@@ -467,14 +569,15 @@ window.DESTINATIONS = [
       "Warung",
       "Area Piknik"
     ],
-    "image": "assets/images/pantai-tambakrejo-blitar.webp",
+    "image": "assets/images/catalog-7.webp",
     "photo": {
-      "file": "pantai-tambakrejo-blitar.webp",
+      "file": "assets/images/catalog-7.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Tambakrejo_Blitar.jpg",
       "photographer": "Yovi Prasetyo",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Pantai Tambakrejo ? foto Yovi Prasetyo; CC BY-SA 4.0. Diubah ukuran dan diproses ke WebP 1200?675; turunan BY-SA tetap di bawah CC BY-SA 4.0 jika berlaku. Sumber https://commons.wikimedia.org/wiki/File:Pantai_Tambakrejo_Blitar.jpg; lisensi https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Pantai Tambakrejo ? foto Yovi Prasetyo; CC BY-SA 4.0. Diubah ukuran dan diproses ke WebP 1200?675; turunan BY-SA tetap di bawah CC BY-SA 4.0 jika berlaku. Sumber https://commons.wikimedia.org/wiki/File:Pantai_Tambakrejo_Blitar.jpg; lisensi https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "7",
@@ -503,6 +606,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 342,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -542,14 +652,15 @@ window.DESTINATIONS = [
       "Penyewaan Alat Snorkeling",
       "snorkeling"
     ],
-    "image": "assets/images/pantai-serang-blitar.webp",
+    "image": "assets/images/catalog-8.webp",
     "photo": {
-      "file": "pantai-serang-blitar.webp",
+      "file": "assets/images/catalog-8.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serang,_Panggungrejo,_Blitar,_East_Java,_Indonesia_-_panoramio.jpg",
       "photographer": "GusJuned",
       "license": "CC BY-SA 3.0 Unported",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "attribution": "Pantai Serang ? foto GusJuned; CC BY-SA 3.0 Unported. Sumber: https://commons.wikimedia.org/wiki/File:Serang,_Panggungrejo,_Blitar,_East_Java,_Indonesia_-_panoramio.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Pantai Serang ? foto GusJuned; CC BY-SA 3.0 Unported. Sumber: https://commons.wikimedia.org/wiki/File:Serang,_Panggungrejo,_Blitar,_East_Java,_Indonesia_-_panoramio.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "8",
@@ -578,6 +689,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 2964,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -614,14 +732,15 @@ window.DESTINATIONS = [
       "Warung",
       "Area Foto"
     ],
-    "image": "assets/images/kayangan-api-bojonegoro.webp",
+    "image": "assets/images/catalog-9.webp",
     "photo": {
-      "file": "kayangan-api-bojonegoro.webp",
+      "file": "assets/images/catalog-9.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kayangan_Api_Bojonegoro2.jpg",
       "photographer": "Government of Bojonegoro",
       "license": "Public domain (Indonesian government work)",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
-      "attribution": "Foto Pemerintah Kabupaten Bojonegoro; karya pemerintah Indonesia berstatus domain publik. Diolah menjadi WebP 1200x675."
+      "attribution": "Foto Pemerintah Kabupaten Bojonegoro; karya pemerintah Indonesia berstatus domain publik. Diolah menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "9",
@@ -650,6 +769,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 2726,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.4,
+        "count": 2726,
+        "source": "Google Maps; Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.4,
+        "count": 2726,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Bojonegoro",
+      "address": "Sendangharjo, Kec. Ngasem",
+      "category": "Wisata Alam",
+      "row": 2,
+      "name": "Kayangan Api"
     }
   },
   {
@@ -687,14 +834,15 @@ window.DESTINATIONS = [
       "Area Piknik",
       "fotografi"
     ],
-    "image": "assets/images/waduk-pacal-bojonegoro.webp",
+    "image": "assets/images/catalog-10.webp",
     "photo": {
-      "file": "waduk-pacal-bojonegoro.webp",
+      "file": "assets/images/catalog-10.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waduk_Pacal_Bojonegoro.jpg",
       "photographer": "Government of Bojonegoro, Indonesia",
       "license": "Public domain (Indonesian government work)",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
-      "attribution": "Waduk Pacal ? foto Government of Bojonegoro, Indonesia; Public domain (Indonesian government work). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Waduk_Pacal_Bojonegoro.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia."
+      "attribution": "Waduk Pacal ? foto Government of Bojonegoro, Indonesia; Public domain (Indonesian government work). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Waduk_Pacal_Bojonegoro.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "10",
@@ -723,6 +871,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 238,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.4,
+        "count": 238,
+        "source": "Google Maps; Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.4,
+        "count": 238,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Bojonegoro",
+      "address": "Kedungsumber, Kec. Temayang",
+      "category": "Wisata Alam",
+      "row": 1,
+      "name": "Waduk Pacal"
     }
   },
   {
@@ -793,7 +969,36 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 3343,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.4,
+        "count": 3344,
+        "source": "Google Maps; Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.4,
+        "count": 3343,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Bojonegoro",
+      "address": "Jl. Rajekwesi, Jetak",
+      "category": "Wisata Rekreasi",
+      "row": 8,
+      "name": "Taman Rajekwesi"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 12,
@@ -830,14 +1035,15 @@ window.DESTINATIONS = [
       "Area Kemah",
       "gunung"
     ],
-    "image": "assets/images/kawah-wurung-bondowoso.webp",
+    "image": "assets/images/catalog-12.webp",
     "photo": {
-      "file": "kawah-wurung-bondowoso.webp",
+      "file": "assets/images/catalog-12.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kawah_Wurung_Bondowoso.jpg",
       "photographer": "Rezamega13",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Kawah Wurung ? foto Rezamega13; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Kawah_Wurung_Bondowoso.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+      "attribution": "Kawah Wurung ? foto Rezamega13; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Kawah_Wurung_Bondowoso.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "12",
@@ -866,6 +1072,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 1928,
+      "source": "Google Maps; Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -932,7 +1145,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 398,
+      "source": "Google Maps; Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 14,
@@ -971,14 +1192,15 @@ window.DESTINATIONS = [
       "Toko Oleh-oleh",
       "ziarah"
     ],
-    "image": "assets/images/makam-sunan-giri-gresik.webp",
+    "image": "assets/images/catalog-14.webp",
     "photo": {
-      "file": "makam-sunan-giri-gresik.webp",
+      "file": "assets/images/catalog-14.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makam_Sunan_Giri_Gapura_Undakan_Pertama.jpg",
       "photographer": "Adhi Kurniawan",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Foto gerbang kompleks Makam Sunan Giri; Adhi Kurniawan; CC BY-SA 4.0. Diolah menjadi WebP 1200x675."
+      "attribution": "Foto gerbang kompleks Makam Sunan Giri; Adhi Kurniawan; CC BY-SA 4.0. Diolah menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "14",
@@ -1007,6 +1229,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 1720,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -1044,14 +1273,15 @@ window.DESTINATIONS = [
       "Area Ziarah",
       "ziarah"
     ],
-    "image": "assets/images/makam-maulana-malik-ibrahim-gresik.webp",
+    "image": "assets/images/catalog-15.webp",
     "photo": {
-      "file": "makam-maulana-malik-ibrahim-gresik.webp",
+      "file": "assets/images/catalog-15.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makam_Maulana_Malik_Ibrahim_Tomb_Complex.jpg",
       "photographer": "Regency Government of Gresik",
       "license": "Public domain (dedicated by author)",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "attribution": "Makam Maulana Malik Ibrahim ? foto Regency Government of Gresik; Public domain (dedicated by author). Sumber: https://commons.wikimedia.org/wiki/File:Makam_Maulana_Malik_Ibrahim_Tomb_Complex.jpg; lisensi: https://creativecommons.org/publicdomain/mark/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+      "attribution": "Makam Maulana Malik Ibrahim ? foto Regency Government of Gresik; Public domain (dedicated by author). Sumber: https://commons.wikimedia.org/wiki/File:Makam_Maulana_Malik_Ibrahim_Tomb_Complex.jpg; lisensi: https://creativecommons.org/publicdomain/mark/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "15",
@@ -1080,6 +1310,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 2853,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -1115,14 +1352,15 @@ window.DESTINATIONS = [
       "Area Foto",
       "fotografi"
     ],
-    "image": "assets/images/bukit-jamur-gresik.webp",
+    "image": "assets/images/catalog-16.webp",
     "photo": {
-      "file": "bukit-jamur-gresik.webp",
+      "file": "assets/images/catalog-16.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_dibukit_jamur.jpg",
       "photographer": "Rizaldby",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Formasi batu kapur berbentuk jamur di Bungah, Gresik; Rizaldby; CC BY-SA 4.0. Dipotong, sedikit dinaikkan kecerahannya, dan diubah menjadi WebP 1200x675."
+      "attribution": "Formasi batu kapur berbentuk jamur di Bungah, Gresik; Rizaldby; CC BY-SA 4.0. Dipotong, sedikit dinaikkan kecerahannya, dan diubah menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "16",
@@ -1151,6 +1389,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4,
+      "count": 668,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -1191,14 +1436,15 @@ window.DESTINATIONS = [
       "Area Kemah",
       "Pemandu"
     ],
-    "image": "assets/images/pantai-papuma-jember.webp",
+    "image": "assets/images/catalog-17.webp",
     "photo": {
-      "file": "pantai-papuma-jember.webp",
+      "file": "assets/images/catalog-17.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Papuma_Jember.jpg",
       "photographer": "Aku cewe",
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "attribution": "Pantai Papuma Jember; Aku cewe; CC0 1.0. Cropped/resized to 1200x675 WebP."
+      "attribution": "Pantai Papuma Jember; Aku cewe; CC0 1.0. Cropped/resized to 1200x675 WebP.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "17",
@@ -1227,6 +1473,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 5624,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -1263,14 +1516,15 @@ window.DESTINATIONS = [
       "Warung",
       "Area Piknik"
     ],
-    "image": "assets/images/pantai-watu-ulo-jember.webp",
+    "image": "assets/images/catalog-18.webp",
     "photo": {
-      "file": "pantai-watu-ulo-jember.webp",
+      "file": "assets/images/catalog-18.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Watu_Ulo_Jember.jpg",
       "photographer": "Ardhan Febriansyah",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Pantai Watu Ulo ? foto Ardhan Febriansyah; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Watu_Ulo_Jember.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Pantai Watu Ulo ? foto Ardhan Febriansyah; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Watu_Ulo_Jember.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "18",
@@ -1299,6 +1553,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 2809,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -1364,7 +1625,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 258,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 20,
@@ -1435,7 +1704,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 1830,
+      "source": "Google Maps (17-11-2026); tebuireng.online; Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 21,
@@ -1470,14 +1747,15 @@ window.DESTINATIONS = [
       "Area Foto",
       "gunung"
     ],
-    "image": "assets/images/candi-rimbi-jombang.webp",
+    "image": "assets/images/catalog-21.webp",
     "photo": {
-      "file": "candi-rimbi-jombang.webp",
+      "file": "assets/images/catalog-21.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candi_Rimbi_%281%29.jpg",
       "photographer": "Imam Khairul Annas",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Candi Rimbi ? foto: Imam Khairul Annas. Foto Candi Rimbi, Pulosari, Bareng, Jombang. Diubah ukuran/dipotong ke 1200?675 WebP; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Rimbi_%281%29.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Candi Rimbi ? foto: Imam Khairul Annas. Foto Candi Rimbi, Pulosari, Bareng, Jombang. Diubah ukuran/dipotong ke 1200?675 WebP; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Rimbi_%281%29.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "21",
@@ -1506,6 +1784,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 403,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -1574,7 +1859,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 2275,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 23,
@@ -1614,14 +1907,15 @@ window.DESTINATIONS = [
       "gunung",
       "danau"
     ],
-    "image": "assets/images/gunung-kelud-kediri.webp",
+    "image": "assets/images/catalog-23.webp",
     "photo": {
-      "file": "gunung-kelud-kediri.webp",
+      "file": "assets/images/catalog-23.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Kelud.jpg",
       "photographer": "Hana Makara",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Gunung Kelud ? foto Hana Makara; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Gunung_Kelud.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+      "attribution": "Gunung Kelud ? foto Hana Makara; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Gunung_Kelud.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "23",
@@ -1650,6 +1944,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 3005,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -1684,14 +1985,15 @@ window.DESTINATIONS = [
       "Toilet",
       "Area Foto"
     ],
-    "image": "assets/images/candi-surowono-kediri.webp",
+    "image": "assets/images/catalog-24.webp",
     "photo": {
-      "file": "candi-surowono-kediri.webp",
+      "file": "assets/images/catalog-24.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candi_Surowono1.jpg",
       "photographer": "Ministry of Education and Culture of Indonesia",
       "license": "Public domain (Government of Indonesia; Article 43, Law 28/2014)",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-IDGov",
-      "attribution": "Candi Surowono; source image by Ministry of Education and Culture of Indonesia via kebudayaan.kemdikbud.go.id. Public domain in Indonesia; cropped/resized to 1200x675 WebP."
+      "attribution": "Candi Surowono; source image by Ministry of Education and Culture of Indonesia via kebudayaan.kemdikbud.go.id. Public domain in Indonesia; cropped/resized to 1200x675 WebP.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "24",
@@ -1720,6 +2022,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 1125,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -1794,7 +2103,36 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 6362,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.6,
+        "count": 6338,
+        "source": "Google Maps (17-11-2026); wbl.co.id; Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.6,
+        "count": 6362,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Lamongan",
+      "address": "Jl. Raya Paciran, Kec. Paciran",
+      "category": "Wisata Rekreasi",
+      "row": 15,
+      "name": "Wisata Bahari Lamongan (WBL)"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 26,
@@ -1863,7 +2201,36 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 3189,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.5,
+        "count": 3186,
+        "source": "Google Maps (17-11-2026); Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.5,
+        "count": 3189,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Lamongan",
+      "address": "Jl. Raya Paciran, Kec. Paciran",
+      "category": "Wisata Edukasi",
+      "row": 16,
+      "name": "Maharani Zoo & Goa"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 27,
@@ -1904,14 +2271,15 @@ window.DESTINATIONS = [
       "Toko Oleh-oleh",
       "ziarah"
     ],
-    "image": "assets/images/makam-sunan-drajat-lamongan.webp",
+    "image": "assets/images/catalog-27.webp",
     "photo": {
-      "file": "makam-sunan-drajat-lamongan.webp",
+      "file": "assets/images/catalog-27.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makam_Sunan_Drajat.jpg",
       "photographer": "Government of Lamongan",
       "license": "Public domain (Indonesian government work)",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
-      "attribution": "Makam Sunan Drajat & Museum ? foto: Government of Lamongan. Foto kompleks Makam Sunan Drajat dari sumber Pemerintah Lamongan. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Makam_Sunan_Drajat.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+      "attribution": "Makam Sunan Drajat & Museum ? foto: Government of Lamongan. Foto kompleks Makam Sunan Drajat dari sumber Pemerintah Lamongan. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Makam_Sunan_Drajat.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "27",
@@ -1940,6 +2308,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 1548,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.7,
+        "count": 1547,
+        "source": "Google Maps (17-11-2026); Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 1548,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Lamongan",
+      "address": "Drajat, Kec. Paciran",
+      "category": "Wisata Religi",
+      "row": 17,
+      "name": "Makam Sunan Drajat & Museum"
     }
   },
   {
@@ -1979,14 +2375,15 @@ window.DESTINATIONS = [
       "Area Kemah",
       "air terjun"
     ],
-    "image": "assets/images/air-terjun-tumpak-sewu-lumajang.webp",
+    "image": "assets/images/catalog-28.webp",
     "photo": {
-      "file": "air-terjun-tumpak-sewu-lumajang.webp",
+      "file": "assets/images/catalog-28.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tumpak_Sewu.jpg",
       "photographer": "Chamomils18",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Tumpak Sewu Waterfall in Lumajang; Chamomils18; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+      "attribution": "Tumpak Sewu Waterfall in Lumajang; Chamomils18; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "28",
@@ -2015,6 +2412,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 10131,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.8,
+        "count": 10076,
+        "source": "Google Maps (17-11-2026); Pengetahuan umum",
+        "date": null
+      },
+      {
+        "value": 4.8,
+        "count": 10131,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Lumajang",
+      "address": "Sidomulyo, Kec. Pronojiwo",
+      "category": "Wisata Alam",
+      "row": 77,
+      "name": "Air Terjun Tumpak Sewu"
     }
   },
   {
@@ -2054,8 +2479,20 @@ window.DESTINATIONS = [
       "Area Kemah",
       "gunung"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-29.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APuncak_B29_View.jpg",
+      "photographer": "Apundung",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Apundung, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-29.webp",
+      "originalTitle": "File:Puncak B29 View.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Puncak_B29_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "29",
       "nama_wisata": "Puncak B29",
@@ -2083,7 +2520,15 @@ window.DESTINATIONS = [
       "data_quality": "tidak_valid_dikoreksi",
       "rating_asli": "7.4",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": null,
+      "count": 3765,
+      "source": "Google Maps; Pengetahuan umum [KOREKSI: rating asli 7.4 tidak valid → dikoreksi 4.6]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 30,
@@ -2119,14 +2564,15 @@ window.DESTINATIONS = [
       "Area Foto",
       "Museum Kecil"
     ],
-    "image": "assets/images/monumen-kresek-madiun.webp",
+    "image": "assets/images/catalog-30.webp",
     "photo": {
-      "file": "monumen-kresek-madiun.webp",
+      "file": "assets/images/catalog-30.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monumen_Kresek_Madiun.jpg",
       "photographer": "Pengadilan Negeri Madiun",
       "license": "Public domain (Indonesian government work)",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
-      "attribution": "Monumen Kresek ? foto Pengadilan Negeri Madiun; Public domain (Indonesian government work). Diubah ukuran dan diproses ke WebP 1200?675; turunan BY-SA tetap di bawah CC BY-SA 4.0 jika berlaku. Sumber https://commons.wikimedia.org/wiki/File:Monumen_Kresek_Madiun.jpg; lisensi https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+      "attribution": "Monumen Kresek ? foto Pengadilan Negeri Madiun; Public domain (Indonesian government work). Diubah ukuran dan diproses ke WebP 1200?675; turunan BY-SA tetap di bawah CC BY-SA 4.0 jika berlaku. Sumber https://commons.wikimedia.org/wiki/File:Monumen_Kresek_Madiun.jpg; lisensi https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "30",
@@ -2155,6 +2601,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 3662,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '3.662' dikoreksi ke 3662]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -2220,7 +2673,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 353,
+      "source": "Google Maps; Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 32,
@@ -2266,14 +2727,15 @@ window.DESTINATIONS = [
       "gunung",
       "danau"
     ],
-    "image": "assets/images/telaga-sarangan-magetan.webp",
+    "image": "assets/images/catalog-32.webp",
     "photo": {
-      "file": "telaga-sarangan-magetan.webp",
+      "file": "assets/images/catalog-32.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telaga_Sarangan,_Magetan.jpg",
       "photographer": "Raflinoer32",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Telaga Sarangan, Magetan; Raflinoer32; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+      "attribution": "Telaga Sarangan, Magetan; Raflinoer32; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "32",
@@ -2302,6 +2764,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 8361,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.6,
+        "count": 8361,
+        "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '8.361' dikoreksi ke 8361]",
+        "date": null
+      },
+      {
+        "value": 4.6,
+        "count": 8361,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Magetan",
+      "address": "Ngluweng, Sarangan, Kec. Plaosan",
+      "category": "Wisata Alam",
+      "row": 87,
+      "name": "Telaga Sarangan"
     }
   },
   {
@@ -2341,14 +2831,15 @@ window.DESTINATIONS = [
       "Pemandu Pendakian",
       "gunung"
     ],
-    "image": "assets/images/cemoro-sewu-magetan.webp",
+    "image": "assets/images/catalog-33.webp",
     "photo": {
-      "file": "cemoro-sewu-magetan.webp",
+      "file": "assets/images/catalog-33.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cemoro_Sewu_Gunung_Lawu.jpg",
       "photographer": "farhanjourney",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Cemoro Sewu ? foto farhanjourney; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Cemoro_Sewu_Gunung_Lawu.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Cemoro Sewu ? foto farhanjourney; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Cemoro_Sewu_Gunung_Lawu.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "33",
@@ -2377,6 +2868,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 6384,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '6.384' dikoreksi ke 6384]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -2442,7 +2940,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 136,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 35,
@@ -2482,14 +2988,15 @@ window.DESTINATIONS = [
       "Area Piknik",
       "Musholla"
     ],
-    "image": "assets/images/pantai-balekambang-malang.webp",
+    "image": "assets/images/catalog-35.webp",
     "photo": {
-      "file": "pantai-balekambang-malang.webp",
+      "file": "assets/images/catalog-35.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wisata-pantai-balekambang.jpg",
       "photographer": "Bolaruwet",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Pantai Balekambang, Kab. Malang; Bolaruwet; CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675."
+      "attribution": "Pantai Balekambang, Kab. Malang; Bolaruwet; CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "35",
@@ -2518,6 +3025,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 12690,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.4,
+        "count": 12676,
+        "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '12.676' dikoreksi ke 12676]",
+        "date": null
+      },
+      {
+        "value": 4.4,
+        "count": 12690,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Malang",
+      "address": "Srigonco, Kec. Bantur",
+      "category": "Wisata Bahari",
+      "row": 70,
+      "name": "Pantai Balekambang"
     }
   },
   {
@@ -2584,7 +3119,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 2692,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '2.692' dikoreksi ke 2692]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 37,
@@ -2626,14 +3169,15 @@ window.DESTINATIONS = [
       "gunung",
       "air terjun"
     ],
-    "image": "assets/images/coban-rondo-malang.webp",
+    "image": "assets/images/catalog-37.webp",
     "photo": {
-      "file": "coban-rondo-malang.webp",
+      "file": "assets/images/catalog-37.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coban_Rondo_2021.jpg",
       "photographer": "NFarras (Naufal Farras)",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Coban Rondo, Kab. Malang; NFarras (Naufal Farras); CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675."
+      "attribution": "Coban Rondo, Kab. Malang; NFarras (Naufal Farras); CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "37",
@@ -2662,6 +3206,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 12673,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.5,
+        "count": 12664,
+        "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '12.664' dikoreksi ke 12664]",
+        "date": null
+      },
+      {
+        "value": 4.5,
+        "count": 12673,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Malang",
+      "address": "Jl. Coban Rondo, Pandesari, Pujon",
+      "category": "Wisata Alam",
+      "row": 71,
+      "name": "Coban Rondo"
     }
   },
   {
@@ -2696,14 +3268,15 @@ window.DESTINATIONS = [
       "Toilet",
       "Area Foto"
     ],
-    "image": "assets/images/candi-singosari-malang.webp",
+    "image": "assets/images/catalog-38.webp",
     "photo": {
-      "file": "candi-singosari-malang.webp",
+      "file": "assets/images/catalog-38.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candi_Singasari_02_20251124.jpg",
       "photographer": "Anyawakuwaku",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "attribution": "Candi Singosari ? foto Anyawakuwaku; CC BY 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Singasari_02_20251124.jpg; lisensi: https://creativecommons.org/licenses/by/4.0/."
+      "attribution": "Candi Singosari ? foto Anyawakuwaku; CC BY 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Singasari_02_20251124.jpg; lisensi: https://creativecommons.org/licenses/by/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "38",
@@ -2732,6 +3305,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 3895,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '3.895' dikoreksi ke 3895]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -2766,14 +3346,15 @@ window.DESTINATIONS = [
       "Toilet",
       "Area Foto"
     ],
-    "image": "assets/images/candi-bajang-ratu-mojokerto.webp",
+    "image": "assets/images/catalog-39.webp",
     "photo": {
-      "file": "candi-bajang-ratu-mojokerto.webp",
+      "file": "assets/images/catalog-39.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candi_Bajang_Ratu_Mojokerto.jpg",
       "photographer": "Ivuvisual",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Candi Bajang Ratu ? foto Ivuvisual; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Bajang_Ratu_Mojokerto.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+      "attribution": "Candi Bajang Ratu ? foto Ivuvisual; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Candi_Bajang_Ratu_Mojokerto.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "39",
@@ -2802,6 +3383,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 2517,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '2.517' dikoreksi ke 2517]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -2840,14 +3428,15 @@ window.DESTINATIONS = [
       "Pemandu",
       "Toko Suvenir"
     ],
-    "image": "assets/images/museum-majapahit-mojokerto.webp",
+    "image": "assets/images/catalog-40.webp",
     "photo": {
-      "file": "museum-majapahit-mojokerto.webp",
+      "file": "assets/images/catalog-40.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trowulan_Museum_3.jpg",
       "photographer": "Gunawan Kartapranata",
       "license": "CC BY-SA 3.0 Unported",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "attribution": "Museum Majapahit ? foto Gunawan Kartapranata; CC BY-SA 3.0 Unported. Sumber: https://commons.wikimedia.org/wiki/File:Trowulan_Museum_3.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Museum Majapahit ? foto Gunawan Kartapranata; CC BY-SA 3.0 Unported. Sumber: https://commons.wikimedia.org/wiki/File:Trowulan_Museum_3.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "40",
@@ -2876,6 +3465,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 3904,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '3.904' dikoreksi ke 3904]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -2944,7 +3540,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.1,
+      "count": 2513,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '2.513' dikoreksi ke 2513]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 42,
@@ -3013,7 +3617,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 4806,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '4.806' dikoreksi ke 4806]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 43,
@@ -3076,7 +3688,15 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 647,
+      "source": "Google Maps (17-11-2026); Pengetahuan umum",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 44,
@@ -3114,14 +3734,15 @@ window.DESTINATIONS = [
       "Area Foto",
       "Museum"
     ],
-    "image": "assets/images/benteng-van-den-bosch-ngawi.webp",
+    "image": "assets/images/catalog-44.webp",
     "photo": {
-      "file": "benteng-van-den-bosch-ngawi.webp",
+      "file": "assets/images/catalog-44.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benteng_Pendem_%28Van_Den_Bosch%29,_Ngawi.jpg",
       "photographer": "Government of Ngawi Regency",
       "license": "Public domain (Indonesian government work)",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
-      "attribution": "Benteng Van Den Bosch (Benteng Pendem) ? foto: Government of Ngawi Regency. Foto gerbang Benteng Van den Bosch di Ngawi. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Benteng_Pendem_%28Van_Den_Bosch%29,_Ngawi.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+      "attribution": "Benteng Van Den Bosch (Benteng Pendem) ? foto: Government of Ngawi Regency. Foto gerbang Benteng Van den Bosch di Ngawi. Diubah ukuran/dipotong ke 1200?675 WebP. Sumber: https://commons.wikimedia.org/wiki/File:Benteng_Pendem_%28Van_Den_Bosch%29,_Ngawi.jpg; lisensi: https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "44",
@@ -3150,6 +3771,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 6961,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.5,
+        "count": 6953,
+        "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '6.953' dikoreksi ke 6953]",
+        "date": null
+      },
+      {
+        "value": 4.5,
+        "count": 6961,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Ngawi",
+      "address": "Pelem, Kec. Ngawi",
+      "category": "Wisata Sejarah",
+      "row": 95,
+      "name": "Benteng Van Den Bosch (Benteng Pendem)"
     }
   },
   {
@@ -3186,14 +3835,15 @@ window.DESTINATIONS = [
       "Ruang Pameran",
       "Pemandu"
     ],
-    "image": "assets/images/museum-trinil-ngawi.webp",
+    "image": "assets/images/catalog-45.webp",
     "photo": {
-      "file": "museum-trinil-ngawi.webp",
+      "file": "assets/images/catalog-45.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patung_Gajah_di_Museum_Trinil,_Ngawi.jpg",
       "photographer": "Government of Ngawi Regency",
       "license": "Public domain (Indonesian government work)",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Indonesia",
-      "attribution": "Foto koleksi luar Museum Trinil; Pemerintah Kabupaten Ngawi; domain publik. Diolah WebP 1200x675."
+      "attribution": "Foto koleksi luar Museum Trinil; Pemerintah Kabupaten Ngawi; domain publik. Diolah WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "45",
@@ -3222,6 +3872,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 1481,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '1.481' dikoreksi ke 1481]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -3260,14 +3917,15 @@ window.DESTINATIONS = [
       "Pemandu",
       "Toko Suvenir"
     ],
-    "image": "assets/images/goa-gong-pacitan.webp",
+    "image": "assets/images/catalog-46.webp",
     "photo": {
-      "file": "goa-gong-pacitan.webp",
+      "file": "assets/images/catalog-46.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gua_Gong_Pacitan.jpg",
       "photographer": "Government of Pacitan, Indonesia",
       "license": "Public domain (Indonesian government work)",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-IDGov",
-      "attribution": "Foto interior Goa Gong dari situs Dinas Pariwisata Pacitan; domain publik sebagai karya pemerintah. Diolah menjadi WebP 1200x675."
+      "attribution": "Foto interior Goa Gong dari situs Dinas Pariwisata Pacitan; domain publik sebagai karya pemerintah. Diolah menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "46",
@@ -3296,6 +3954,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 5726,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '5.726' dikoreksi ke 5726]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -3332,14 +3997,15 @@ window.DESTINATIONS = [
       "Warung",
       "Area Piknik"
     ],
-    "image": "assets/images/pantai-klayar-pacitan.webp",
+    "image": "assets/images/catalog-47.webp",
     "photo": {
-      "file": "pantai-klayar-pacitan.webp",
+      "file": "assets/images/catalog-47.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Klayar_Pacitan.jpg",
       "photographer": "Noer Fitria Putra Setyono",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Pantai Klayar ? foto Noer Fitria Putra Setyono; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Klayar_Pacitan.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Pantai Klayar ? foto Noer Fitria Putra Setyono; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Klayar_Pacitan.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "47",
@@ -3368,6 +4034,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 12252,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.5,
+        "count": 12244,
+        "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '12.244' dikoreksi ke 12244]",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 12252,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Pacitan",
+      "address": "Sendang, Kec. Donorojo",
+      "category": "Wisata Bahari",
+      "row": 72,
+      "name": "Pantai Klayar"
     }
   },
   {
@@ -3407,14 +4101,15 @@ window.DESTINATIONS = [
       "Penginapan",
       "keluarga"
     ],
-    "image": "assets/images/pantai-teleng-ria-pacitan.webp",
+    "image": "assets/images/catalog-48.webp",
     "photo": {
-      "file": "pantai-teleng-ria-pacitan.webp",
+      "file": "assets/images/catalog-48.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Teleng_Ria,_Pacitan,_Jawa_Timur.jpg",
       "photographer": "Stella Nostra G. A",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Pantai Teleng Ria ? foto Stella Nostra G. A; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Teleng_Ria,_Pacitan,_Jawa_Timur.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Pantai Teleng Ria ? foto Stella Nostra G. A; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Teleng_Ria,_Pacitan,_Jawa_Timur.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "48",
@@ -3443,6 +4138,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 1689,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '1.689' dikoreksi ke 1689]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -3477,14 +4179,15 @@ window.DESTINATIONS = [
       "Toilet",
       "Warung"
     ],
-    "image": "assets/images/pantai-talang-siring-pamekasan.webp",
+    "image": "assets/images/catalog-49.webp",
     "photo": {
-      "file": "pantai-talang-siring-pamekasan.webp",
+      "file": "assets/images/catalog-49.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wisata_Pantai_Talang_Siring_Pamekasan.jpg",
       "photographer": "Alfiyah Rizzy Afdiquni",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Pantai Talang Siring, Pamekasan; Alfiyah Rizzy Afdiquni; CC BY-SA 4.0. Diolah menjadi WebP 1200x675."
+      "attribution": "Pantai Talang Siring, Pamekasan; Alfiyah Rizzy Afdiquni; CC BY-SA 4.0. Diolah menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "49",
@@ -3513,6 +4216,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.1,
+      "count": 2036,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '2.036' dikoreksi ke 2036]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -3549,14 +4259,15 @@ window.DESTINATIONS = [
       "Area Foto",
       "Taman"
     ],
-    "image": "assets/images/monumen-arek-lancor-pamekasan.webp",
+    "image": "assets/images/catalog-50.webp",
     "photo": {
-      "file": "monumen-arek-lancor-pamekasan.webp",
+      "file": "assets/images/catalog-50.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monumen_Arek_Lancor_Pamekasan.jpg",
       "photographer": "Andika Faris",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Monumen Arek Lancor ? foto Andika Faris; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Monumen_Arek_Lancor_Pamekasan.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Monumen Arek Lancor ? foto Andika Faris; CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Monumen_Arek_Lancor_Pamekasan.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "50",
@@ -3585,6 +4296,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 10467,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '10.467' dikoreksi ke 10467]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -3633,14 +4351,15 @@ window.DESTINATIONS = [
       "gunung",
       "satwa"
     ],
-    "image": "assets/images/taman-safari-prigen.webp",
+    "image": "assets/images/catalog-51.webp",
     "photo": {
-      "file": "taman-safari-prigen.webp",
+      "file": "assets/images/catalog-51.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singa_Taman_Safari_Prigen.jpg",
       "photographer": "Ardhan Febriansyah",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Lions at Taman Safari Indonesia II Prigen, Pasuruan; Ardhan Febriansyah; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+      "attribution": "Lions at Taman Safari Indonesia II Prigen, Pasuruan; Ardhan Febriansyah; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "51",
@@ -3669,6 +4388,34 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 31336,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.7,
+        "count": 73085,
+        "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '73.085' dikoreksi ke 73085]",
+        "date": null
+      },
+      {
+        "value": 4.8,
+        "count": 31336,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Pasuruan",
+      "address": "RT.12/RW.06, Gn. Princi, Jatiarjo, Prigen",
+      "category": "Wisata Edukasi",
+      "row": 58,
+      "name": "Taman Safari Prigen"
     }
   },
   {
@@ -3704,14 +4451,15 @@ window.DESTINATIONS = [
       "Area Foto",
       "gunung"
     ],
-    "image": "assets/images/candi-jawi-pasuruan.webp",
+    "image": "assets/images/catalog-52.webp",
     "photo": {
-      "file": "candi-jawi-pasuruan.webp",
+      "file": "assets/images/catalog-52.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:033_With_Muslim_Students,_Candi_Jawi_(26544601768).jpg",
       "photographer": "Anandajoti Bhikkhu",
       "license": "CC BY 2.0 Generic",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "attribution": "Candi Jawi ? foto Anandajoti Bhikkhu; CC BY 2.0 Generic. Sumber: https://commons.wikimedia.org/wiki/File:033_With_Muslim_Students,_Candi_Jawi_(26544601768).jpg; lisensi: https://creativecommons.org/licenses/by/2.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675."
+      "attribution": "Candi Jawi ? foto Anandajoti Bhikkhu; CC BY 2.0 Generic. Sumber: https://commons.wikimedia.org/wiki/File:033_With_Muslim_Students,_Candi_Jawi_(26544601768).jpg; lisensi: https://creativecommons.org/licenses/by/2.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "52",
@@ -3740,6 +4488,13 @@ window.DESTINATIONS = [
       "data_quality": "terverifikasi",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 2108,
+      "source": "Google Maps; Pengetahuan umum [FORMAT: jumlah_ulasan dari '2.108' dikoreksi ke 2108]",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -3778,8 +4533,21 @@ window.DESTINATIONS = [
       "gunung",
       "air terjun"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-53.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APintu_masuk_kawasan_wisata_air_terjun_Kakek_Bodo.jpg",
+      "photographer": "Dinas Komunikasi dan Informatika Pemerintah Provinsi Jawa Timur",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "Dinas Komunikasi dan Informatika Pemerintah Provinsi Jawa Timur, Wikimedia Commons, Public domain",
+      "file": "assets/images/catalog-53.webp",
+      "originalTitle": "File:Pintu masuk kawasan wisata air terjun Kakek Bodo.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pintu_masuk_kawasan_wisata_air_terjun_Kakek_Bodo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons",
+      "licenseUrlNote": "Commons API menandai berkas Public domain tetapi tidak memberikan URL lisensi spesifik; tautan ini menjelaskan kebijakan kategori lisensi Commons."
+    },
     "source": {
       "id": "53",
       "nama_wisata": "Air Terjun Kakek Bodo",
@@ -3807,7 +4575,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 2156,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 54,
@@ -3847,14 +4623,15 @@ window.DESTINATIONS = [
       "gunung",
       "danau"
     ],
-    "image": "assets/images/telaga-ngebel-ponorogo.webp",
+    "image": "assets/images/catalog-54.webp",
     "photo": {
-      "file": "telaga-ngebel-ponorogo.webp",
+      "file": "assets/images/catalog-54.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telaga_ngebel_1.jpg",
       "photographer": "Akangradhit",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Telaga Ngebel ? foto Akangradhit; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Telaga_ngebel_1.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Telaga Ngebel ? foto Akangradhit; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Telaga_ngebel_1.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "54",
@@ -3883,6 +4660,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 3842,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -3949,7 +4733,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 1253,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 56,
@@ -4014,7 +4806,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 587,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 57,
@@ -4061,14 +4861,15 @@ window.DESTINATIONS = [
       "Kuda",
       "gunung"
     ],
-    "image": "assets/images/gunung-bromo.webp",
+    "image": "assets/images/catalog-57.webp",
     "photo": {
-      "file": "gunung-bromo.webp",
+      "file": "assets/images/catalog-57.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Bromo_sunrise_-_Indonesia.jpg",
       "photographer": "Thomas Fuhrmann",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Gunung Bromo sunrise, sea of sand and Semeru in background; Thomas Fuhrmann; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+      "attribution": "Gunung Bromo sunrise, sea of sand and Semeru in background; Thomas Fuhrmann; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "57",
@@ -4097,6 +4898,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 13827,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.8,
+        "count": 45231,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 13827,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Probolinggo / Pasuruan / Malang / Lumajang",
+      "address": "Kawasan TNBTS, Tosari / Sukapura",
+      "category": "Wisata Alam",
+      "row": 68,
+      "name": "Gunung Bromo"
     }
   },
   {
@@ -4134,14 +4963,15 @@ window.DESTINATIONS = [
       "Pemandu",
       "air terjun"
     ],
-    "image": "assets/images/air-terjun-madakaripura-probolinggo.webp",
+    "image": "assets/images/catalog-58.webp",
     "photo": {
-      "file": "air-terjun-madakaripura-probolinggo.webp",
+      "file": "assets/images/catalog-58.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Terjun_Madakaripura_Probolinggo.jpg",
       "photographer": "Yyp1607",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Air Terjun Madakaripura ? foto Yyp1607; CC BY-SA 4.0. Diubah ke WebP 1200?675 dengan crop atau canvas blur untuk mempertahankan komposisi; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Air_Terjun_Madakaripura_Probolinggo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+      "attribution": "Air Terjun Madakaripura ? foto Yyp1607; CC BY-SA 4.0. Diubah ke WebP 1200?675 dengan crop atau canvas blur untuk mempertahankan komposisi; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Air_Terjun_Madakaripura_Probolinggo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "58",
@@ -4170,6 +5000,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 8432,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -4239,7 +5076,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 1876,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 60,
@@ -4279,8 +5124,20 @@ window.DESTINATIONS = [
       "keluarga",
       "rekreasi"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-60.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Camplong_-_panoramio.jpg",
+      "photographer": "Vebra",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Vebra, Wikimedia Commons, CC BY 3.0",
+      "file": "assets/images/catalog-60.webp",
+      "originalTitle": "File:Pantai Camplong - panoramio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Pantai_Camplong_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "60",
       "nama_wisata": "Pantai Camplong",
@@ -4308,7 +5165,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 1543,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 61,
@@ -4341,8 +5206,20 @@ window.DESTINATIONS = [
       "Toilet",
       "air terjun"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-61.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAir_Terjun_Toroan_Sampang_Madura_01.jpg",
+      "photographer": "Arsha Fathan",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Arsha Fathan, Wikimedia Commons, CC0",
+      "file": "assets/images/catalog-61.webp",
+      "originalTitle": "File:Air Terjun Toroan Sampang Madura 01.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Air_Terjun_Toroan_Sampang_Madura_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "61",
       "nama_wisata": "Air Terjun Toroan",
@@ -4370,7 +5247,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 872,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 62,
@@ -4404,8 +5289,20 @@ window.DESTINATIONS = [
       "Toilet",
       "Warung"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-62.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHUTAN_KERA_NEPA_BANYUATES_SAMPANG_-_panoramio.jpg",
+      "photographer": "Syafii muhammad muni…",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Syafii muhammad muni…, Wikimedia Commons, CC BY-SA 3.0",
+      "file": "assets/images/catalog-62.webp",
+      "originalTitle": "File:HUTAN KERA NEPA BANYUATES SAMPANG - panoramio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/HUTAN_KERA_NEPA_BANYUATES_SAMPANG_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "62",
       "nama_wisata": "Hutan Kera Nepa",
@@ -4433,7 +5330,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.1,
+      "count": 654,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 63,
@@ -4467,8 +5372,20 @@ window.DESTINATIONS = [
       "Toilet",
       "Area Foto"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-63.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACandi_Pari_1.jpg",
+      "photographer": "Gunawan Kartapranata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Gunawan Kartapranata, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-63.webp",
+      "originalTitle": "File:Candi Pari 1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Candi_Pari_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "63",
       "nama_wisata": "Candi Pari",
@@ -4496,7 +5413,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 1287,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 64,
@@ -4536,14 +5461,15 @@ window.DESTINATIONS = [
       "budaya",
       "alam"
     ],
-    "image": "assets/images/museum-mpu-tantular-sidoarjo.webp",
+    "image": "assets/images/catalog-64.webp",
     "photo": {
-      "file": "museum-mpu-tantular-sidoarjo.webp",
+      "file": "assets/images/catalog-64.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mpu_Tantular_Museum.jpg",
       "photographer": "Gunawan Kartapranata",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Museum Mpu Tantular ? foto: Gunawan Kartapranata; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Mpu_Tantular_Museum.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Museum Mpu Tantular ? foto: Gunawan Kartapranata; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Mpu_Tantular_Museum.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "64",
@@ -4572,6 +5498,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 2341,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -4637,7 +5570,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 987,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 66,
@@ -4679,14 +5620,15 @@ window.DESTINATIONS = [
       "Area Kemah",
       "Menara Pandang"
     ],
-    "image": "assets/images/taman-nasional-baluran.webp",
+    "image": "assets/images/catalog-66.webp",
     "photo": {
-      "file": "taman-nasional-baluran.webp",
+      "file": "assets/images/catalog-66.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180529_taman_nasional_Baluran.jpg",
       "photographer": "Lasthib",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Taman Nasional Baluran ? foto Lasthib; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:20180529_taman_nasional_Baluran.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Taman Nasional Baluran ? foto Lasthib; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:20180529_taman_nasional_Baluran.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "66",
@@ -4715,6 +5657,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 5751,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.6,
+        "count": 8743,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 5751,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Situbondo",
+      "address": "Sumberwaru, Kec. Banyuputih",
+      "category": "Wisata Alam",
+      "row": 106,
+      "name": "Taman Nasional Baluran"
     }
   },
   {
@@ -4755,14 +5725,15 @@ window.DESTINATIONS = [
       "keluarga",
       "rekreasi"
     ],
-    "image": "assets/images/pantai-pasir-putih-situbondo.webp",
+    "image": "assets/images/catalog-67.webp",
     "photo": {
-      "file": "pantai-pasir-putih-situbondo.webp",
+      "file": "assets/images/catalog-67.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_in_Pasir_Putih,_Situbondo,_East_Java,_Indonesia.jpg",
       "photographer": "Benni Indo",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Pantai Pasir Putih Situbondo; Benni Indo; CC BY-SA 4.0. Diolah menjadi WebP 1200x675."
+      "attribution": "Pantai Pasir Putih Situbondo; Benni Indo; CC BY-SA 4.0. Diolah menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "67",
@@ -4791,6 +5762,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 4218,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -4829,14 +5807,15 @@ window.DESTINATIONS = [
       "Pemandu",
       "Toko Suvenir"
     ],
-    "image": "assets/images/keraton-sumenep.webp",
+    "image": "assets/images/catalog-68.webp",
     "photo": {
-      "file": "keraton-sumenep.webp",
+      "file": "assets/images/catalog-68.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keraton_Sumenep.jpg",
       "photographer": "Ivuvisual",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Keraton Sumenep ? foto Ivuvisual; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Keraton_Sumenep.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Keraton Sumenep ? foto Ivuvisual; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675; turunan tetap CC BY-SA 4.0. Sumber: https://commons.wikimedia.org/wiki/File:Keraton_Sumenep.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "68",
@@ -4865,6 +5844,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 3287,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -4902,14 +5888,15 @@ window.DESTINATIONS = [
       "Area Ziarah",
       "ziarah"
     ],
-    "image": "assets/images/masjid-jamik-sumenep.webp",
+    "image": "assets/images/catalog-69.webp",
     "photo": {
-      "file": "masjid-jamik-sumenep.webp",
+      "file": "assets/images/catalog-69.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_Jamik_Sumenep_01.jpg",
       "photographer": "Arsha Fathan",
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "attribution": "Masjid Jamik Sumenep ? foto Arsha Fathan; CC0 1.0 (atribusi sukarela). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Masjid_Jamik_Sumenep_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+      "attribution": "Masjid Jamik Sumenep ? foto Arsha Fathan; CC0 1.0 (atribusi sukarela). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Masjid_Jamik_Sumenep_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "69",
@@ -4938,6 +5925,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 2156,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -4974,14 +5968,15 @@ window.DESTINATIONS = [
       "Warung",
       "Area Piknik"
     ],
-    "image": "assets/images/pantai-lombang-sumenep.webp",
+    "image": "assets/images/catalog-70.webp",
     "photo": {
-      "file": "pantai-lombang-sumenep.webp",
+      "file": "assets/images/catalog-70.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantai_Lombang_01.jpg",
       "photographer": "Arsha Fathan",
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "attribution": "Pantai Lombang ? foto Arsha Fathan; CC0 1.0 (atribusi sukarela). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Lombang_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675."
+      "attribution": "Pantai Lombang ? foto Arsha Fathan; CC0 1.0 (atribusi sukarela). Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Pantai_Lombang_01.jpg; lisensi: https://creativecommons.org/publicdomain/zero/1.0/. Atribusi dicantumkan secara sukarela; foto diolah ke WebP 1200?675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "70",
@@ -5010,6 +6005,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 2543,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -5077,7 +6079,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 5218,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 72,
@@ -5114,8 +6124,20 @@ window.DESTINATIONS = [
       "Penyewaan Alat Snorkeling",
       "snorkeling"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-72.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Karanggongso_Trenggalek.jpg",
+      "photographer": "Pike Santoso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Pike Santoso, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-72.webp",
+      "originalTitle": "File:Pantai Karanggongso Trenggalek.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Pantai_Karanggongso_Trenggalek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "72",
       "nama_wisata": "Pantai Karanggongso",
@@ -5143,7 +6165,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 3127,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 73,
@@ -5208,7 +6238,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 2876,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 74,
@@ -5275,7 +6313,36 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 3898,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.3,
+        "count": 3218,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.2,
+        "count": 3898,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Tuban",
+      "address": "Gedongombo, Kec. Semanding",
+      "category": "Wisata Alam",
+      "row": 21,
+      "name": "Goa Akbar"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 75,
@@ -5341,7 +6408,36 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 1050,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.7,
+        "count": 4521,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 1050,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Tuban",
+      "address": "Kutorejo, Kec. Tuban",
+      "category": "Wisata Religi",
+      "row": 23,
+      "name": "Makam Sunan Bonang"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 76,
@@ -5409,7 +6505,36 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 945,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.3,
+        "count": 2847,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.4,
+        "count": 945,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Tuban",
+      "address": "utorejo, Kecamatan Tuban, Kabupaten Tuban, Jawa Timur",
+      "category": "Wisata Bahari",
+      "row": 31,
+      "name": "Pantai Boom"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 77,
@@ -5444,14 +6569,15 @@ window.DESTINATIONS = [
       "Warung",
       "air terjun"
     ],
-    "image": "assets/images/air-terjun-nglirip-tuban.webp",
+    "image": "assets/images/catalog-77.webp",
     "photo": {
-      "file": "air-terjun-nglirip-tuban.webp",
+      "file": "assets/images/catalog-77.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Terjun_Nglirip.jpg",
       "photographer": "PriantoPujiA",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "attribution": "Air Terjun Nglirip ? foto PriantoPujiA; CC BY 4.0. Diubah menjadi WebP 1200?675 dengan canvas blur agar komposisi portrait tetap utuh. Sumber: https://commons.wikimedia.org/wiki/File:Air_Terjun_Nglirip.jpg; lisensi: https://creativecommons.org/licenses/by/4.0/."
+      "attribution": "Air Terjun Nglirip ? foto PriantoPujiA; CC BY 4.0. Diubah menjadi WebP 1200?675 dengan canvas blur agar komposisi portrait tetap utuh. Sumber: https://commons.wikimedia.org/wiki/File:Air_Terjun_Nglirip.jpg; lisensi: https://creativecommons.org/licenses/by/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "77",
@@ -5480,6 +6606,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 3918,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.4,
+        "count": 1987,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.5,
+        "count": 3918,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kab. Tuban",
+      "address": "Jojogan, Kec. Singgahan",
+      "category": "Wisata Alam",
+      "row": 25,
+      "name": "Air Terjun Nglirip"
     }
   },
   {
@@ -5547,7 +6701,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 3542,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 79,
@@ -5583,14 +6745,15 @@ window.DESTINATIONS = [
       "Warung",
       "Penyewaan Papan Surfing"
     ],
-    "image": "assets/images/pantai-sine-tulungagung.webp",
+    "image": "assets/images/catalog-79.webp",
     "photo": {
-      "file": "pantai-sine-tulungagung.webp",
+      "file": "assets/images/catalog-79.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sine_beach,_Tulungagung_july_2026.jpg",
       "photographer": "Xyebl",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "attribution": "Pantai Sine, Tulungagung; Xyebl; CC BY 4.0. Diolah menjadi WebP 1200x675."
+      "attribution": "Pantai Sine, Tulungagung; Xyebl; CC BY 4.0. Diolah menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "79",
@@ -5619,6 +6782,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 2178,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -5682,7 +6852,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 1243,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 81,
@@ -5727,14 +6905,15 @@ window.DESTINATIONS = [
       "Musholla",
       "satwa"
     ],
-    "image": "assets/images/batu-secret-zoo.webp",
+    "image": "assets/images/catalog-81.webp",
     "photo": {
-      "file": "batu-secret-zoo.webp",
+      "file": "assets/images/catalog-81.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batu_Secret_Zoo.jpg",
       "photographer": "Jfkjaya",
       "license": "CC BY-SA 3.0 Unported",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "attribution": "Jawa Timur Park 2 (Batu Secret Zoo & Museum Satwa) ? foto Jfkjaya; CC BY-SA 3.0 Unported. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Batu_Secret_Zoo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/."
+      "attribution": "Jawa Timur Park 2 (Batu Secret Zoo & Museum Satwa) ? foto Jfkjaya; CC BY-SA 3.0 Unported. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Batu_Secret_Zoo.jpg; lisensi: https://creativecommons.org/licenses/by-sa/3.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "81",
@@ -5763,6 +6942,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "terkoreksi_ketik"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 53361,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.6,
+        "count": 32547,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 53361,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kota Batu",
+      "address": "Jl. Oro-Oro Ombo No.9, Temas",
+      "category": "Wisata Edukasi",
+      "row": 51,
+      "name": "Jawa Timur Park 2 (Batu Secret Zoo & Museum Satwa)"
     }
   },
   {
@@ -5805,14 +7012,15 @@ window.DESTINATIONS = [
       "Musholla",
       "Toko Suvenir"
     ],
-    "image": "assets/images/museum-angkut-batu.webp",
+    "image": "assets/images/catalog-82.webp",
     "photo": {
-      "file": "museum-angkut-batu.webp",
+      "file": "assets/images/catalog-82.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_angkut.jpg",
       "photographer": "Fathiyara95",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Museum Angkut ? foto Fathiyara95; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Museum_angkut.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/."
+      "attribution": "Museum Angkut ? foto Fathiyara95; CC BY-SA 4.0. Diubah ukuran/dipotong ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Museum_angkut.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "82",
@@ -5841,6 +7049,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "terkoreksi_ketik"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 58648,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.6,
+        "count": 28134,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 58648,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kota Batu",
+      "address": "Jl. Terusan Sultan Agung No.2, Ngaglik",
+      "category": "Wisata Sejarah",
+      "row": 49,
+      "name": "Museum Angkut"
     }
   },
   {
@@ -5882,8 +7118,20 @@ window.DESTINATIONS = [
       "Wahana",
       "keluarga"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-83.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASelecta_-_panoramio_(1).jpg",
+      "photographer": "Syafii muhammad muni…",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Syafii muhammad muni…, Wikimedia Commons, CC BY-SA 3.0",
+      "file": "assets/images/catalog-83.webp",
+      "originalTitle": "File:Selecta - panoramio (1).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Selecta_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "83",
       "nama_wisata": "Selecta",
@@ -5911,7 +7159,36 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "terkoreksi_ketik"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 40035,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.5,
+        "count": 18723,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.5,
+        "count": 40035,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kota Batu",
+      "address": "Jl. Raya Selecta No.1, Tulungrejo",
+      "category": "Wisata Rekreasi",
+      "row": 54,
+      "name": "Selecta"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 84,
@@ -5981,7 +7258,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "terkoreksi_ketik"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 8213,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 85,
@@ -6025,14 +7310,15 @@ window.DESTINATIONS = [
       "sejarah",
       "ziarah"
     ],
-    "image": "assets/images/makam-bung-karno-blitar.webp",
+    "image": "assets/images/catalog-85.webp",
     "photo": {
-      "file": "makam-bung-karno-blitar.webp",
+      "file": "assets/images/catalog-85.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makam_BUNG_KARNO_(26102477033).jpg",
       "photographer": "Thank You (25 Millions ) views",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "attribution": "Soekarno Tomb, Blitar; photographer attribution as recorded on Commons; CC BY 2.0. Cropped/resized to 1200x675 WebP."
+      "attribution": "Soekarno Tomb, Blitar; photographer attribution as recorded on Commons; CC BY 2.0. Cropped/resized to 1200x675 WebP.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "85",
@@ -6061,6 +7347,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 6648,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.8,
+        "count": 25847,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 6648,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kota Blitar",
+      "address": "Jl. Ir. Soekarno No.152, Bendogerit",
+      "category": "Wisata Religi",
+      "row": 99,
+      "name": "Makam Bung Karno"
     }
   },
   {
@@ -6098,8 +7412,20 @@ window.DESTINATIONS = [
       "Pemandu",
       "keluarga"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-86.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AISTANA_GEBANG_-_panoramio.jpg",
+      "photographer": "Ferry yulies anezy",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Ferry yulies anezy, Wikimedia Commons, CC BY 3.0",
+      "file": "assets/images/catalog-86.webp",
+      "originalTitle": "File:ISTANA GEBANG - panoramio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/ISTANA_GEBANG_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "86",
       "nama_wisata": "Istana Gebang",
@@ -6127,7 +7453,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 4213,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 87,
@@ -6190,7 +7524,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 1876,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 88,
@@ -6255,7 +7597,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 2341,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 89,
@@ -6325,7 +7675,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 3187,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 90,
@@ -6390,7 +7748,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 1543,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 91,
@@ -6431,8 +7797,20 @@ window.DESTINATIONS = [
       "WiFi Publik",
       "kuliner"
     ],
-    "image": "assets/images/no-image.svg",
-    "photo": null,
+    "image": "assets/images/catalog-91.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAlun-alun_Kota_Madiun-2.jpg",
+      "photographer": "Indonesiagood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Indonesiagood, Wikimedia Commons, CC BY 4.0",
+      "file": "assets/images/catalog-91.webp",
+      "originalTitle": "File:Alun-alun Kota Madiun-2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Alun-alun_Kota_Madiun-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
     "source": {
       "id": "91",
       "nama_wisata": "Alun-Alun Kota Madiun",
@@ -6460,7 +7838,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 4213,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "commons_local"
   },
   {
     "id": 92,
@@ -6496,14 +7882,15 @@ window.DESTINATIONS = [
       "Area Foto",
       "Musholla"
     ],
-    "image": "assets/images/kampung-warna-warni-jodipan-malang.webp",
+    "image": "assets/images/catalog-92.webp",
     "photo": {
-      "file": "kampung-warna-warni-jodipan-malang.webp",
+      "file": "assets/images/catalog-92.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malang_-_Kampung_Warna-Warni_Jodipan_-_Dec_2024.jpg",
       "photographer": "Dominic Nelson",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Kampung Warna-Warni Jodipan, Kota Malang; Dominic Nelson; CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675."
+      "attribution": "Kampung Warna-Warni Jodipan, Kota Malang; Dominic Nelson; CC BY-SA 4.0. Dipotong/diubah ukuran menjadi WebP 1200x675.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "92",
@@ -6532,6 +7919,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 18743,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -6599,7 +7993,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 12654,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 94,
@@ -6635,14 +8037,15 @@ window.DESTINATIONS = [
       "Ruang Pameran",
       "Pemandu"
     ],
-    "image": "assets/images/museum-brawijaya-malang.webp",
+    "image": "assets/images/catalog-94.webp",
     "photo": {
-      "file": "museum-brawijaya-malang.webp",
+      "file": "assets/images/catalog-94.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_Brawijaya_8.jpg",
       "photographer": "Christophe95",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Museum Brawijaya in Malang; Christophe95; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+      "attribution": "Museum Brawijaya in Malang; Christophe95; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "94",
@@ -6671,6 +8074,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 7256,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.6,
+        "count": 8743,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.6,
+        "count": 7256,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kota Malang",
+      "address": "Jl. Besar Ijen No.25A, Gading Kasri",
+      "category": "Wisata Sejarah",
+      "row": 94,
+      "name": "Museum Brawijaya"
     }
   },
   {
@@ -6738,7 +8169,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 3218,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 96,
@@ -6804,7 +8243,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 2847,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 97,
@@ -6871,7 +8318,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 2143,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 98,
@@ -6938,7 +8393,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 1876,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 99,
@@ -7003,7 +8466,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 1543,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 100,
@@ -7041,14 +8512,15 @@ window.DESTINATIONS = [
       "Area Foto",
       "Pusat Informasi"
     ],
-    "image": "assets/images/tugu-pahlawan-surabaya.webp",
+    "image": "assets/images/catalog-100.webp",
     "photo": {
-      "file": "tugu-pahlawan-surabaya.webp",
+      "file": "assets/images/catalog-100.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tugu_Pahlawan_4.jpg",
       "photographer": "Ivuvisual",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Tugu Pahlawan ? foto: Ivuvisual; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Tugu_Pahlawan_4.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama."
+      "attribution": "Tugu Pahlawan ? foto: Ivuvisual; CC BY-SA 4.0. Diubah ukurannya/canvas ke WebP 1200?675. Sumber: https://commons.wikimedia.org/wiki/File:Tugu_Pahlawan_4.jpg; lisensi: https://creativecommons.org/licenses/by-sa/4.0/. Modifikasi: crop/resize atau canvas ditata ke WebP 1200?675; turunan dipertahankan di bawah lisensi CC BY-SA yang sama.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "100",
@@ -7077,6 +8549,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 27559,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4.7,
+        "count": 18743,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.7,
+        "count": 27559,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kota Surabaya",
+      "address": "Jl. Pahlawan, Alun-alun Contong",
+      "category": "Wisata Sejarah",
+      "row": 60,
+      "name": "Monumen Tugu Pahlawan & Museum 10 Nopember"
     }
   },
   {
@@ -7119,14 +8619,15 @@ window.DESTINATIONS = [
       "satwa",
       "keluarga"
     ],
-    "image": "assets/images/kebun-binatang-surabaya.webp",
+    "image": "assets/images/catalog-101.webp",
     "photo": {
-      "file": "kebun-binatang-surabaya.webp",
+      "file": "assets/images/catalog-101.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beruang_Madu_di_Kebun_Binatang_Surabaya.jpg",
       "photographer": "Moel81",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Sun bear, one of the Surabaya Zoo collection; Moel81; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+      "attribution": "Sun bear, one of the Surabaya Zoo collection; Moel81; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "101",
@@ -7155,6 +8656,34 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 56762,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "catalogRatingObservations": [
+      {
+        "value": 4,
+        "count": 24318,
+        "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+        "date": null
+      },
+      {
+        "value": 4.4,
+        "count": 56762,
+        "source": "wisata jatim akhir2.csv",
+        "date": null
+      }
+    ],
+    "csvMatch": {
+      "city": "Kota Surabaya",
+      "address": "Jl. Setail No.1, Darmo, Wonokromo",
+      "category": "Wisata Edukasi",
+      "row": 50,
+      "name": "Kebun Binatang Surabaya (KBS)"
     }
   },
   {
@@ -7194,14 +8723,15 @@ window.DESTINATIONS = [
       "Toko Suvenir",
       "keluarga"
     ],
-    "image": "assets/images/house-of-sampoerna-surabaya.webp",
+    "image": "assets/images/catalog-102.webp",
     "photo": {
-      "file": "house-of-sampoerna-surabaya.webp",
+      "file": "assets/images/catalog-102.webp",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_House_Of_Sampoerna.jpg",
       "photographer": "Haffata Yahfitu",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Interior of House of Sampoerna Museum, Surabaya; Haffata Yahfitu; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained."
+      "attribution": "Interior of House of Sampoerna Museum, Surabaya; Haffata Yahfitu; CC BY-SA 4.0. Cropped/resized to 1200x675 WebP; share-alike terms retained.",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan."
     },
     "source": {
       "id": "102",
@@ -7230,6 +8760,13 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
+    },
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 14213,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
     }
   },
   {
@@ -7299,7 +8836,15 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.1,
+      "count": 21543,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
   },
   {
     "id": 104,
@@ -7364,7 +8909,4056 @@ window.DESTINATIONS = [
       "data_quality": "estimasi_ai",
       "rating_asli": "",
       "koordinat_status": "estimasi_ai"
-    }
+    },
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 8213,
+      "source": "Pengetahuan umum; Data perlu verifikasi ulang",
+      "sourceDate": null,
+      "verification": "legacy catalog value; source metadata preserved"
+    },
+    "photoStatus": "needs_manual_search"
+  },
+  {
+    "id": 105,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.2,
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 1715,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Deling, Kec. Sekar",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 3,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.2/5",
+      "csvReviews": "1715",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Negeri Atas Angin Bojonegoro"
+    },
+    "name": "Negeri Atas Angin Bojonegoro"
+  },
+  {
+    "id": 106,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Edukasi",
+    "kategori": "edukasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 229,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Wonocolo, Kec. Kedewan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Edukasi",
+      "Wisata Edukasi",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 4,
+      "csvCategory": "Wisata Edukasi",
+      "csvRating": "4.4/5",
+      "csvReviews": "229",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Teksas Wonocolo (Wisata Migas)"
+    },
+    "name": "Teksas Wonocolo (Wisata Migas)"
+  },
+  {
+    "id": 107,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.1,
+    "aggregateRating": {
+      "value": 4.1,
+      "count": 898,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Bendo, Kec. Kapas",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 5,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.1/5",
+      "csvReviews": "898",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Waduk Grobogan"
+    },
+    "name": "Waduk Grobogan"
+  },
+  {
+    "id": 108,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.1,
+    "aggregateRating": {
+      "value": 4.1,
+      "count": 147,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Kedungsumber, Kec. Temayang",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 6,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.1/5",
+      "csvReviews": "147",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Air Terjun Kedung Maor"
+    },
+    "name": "Air Terjun Kedung Maor"
+  },
+  {
+    "id": 109,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 1188,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Ngunut, Kec. Dander",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 7,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.4/5",
+      "csvReviews": "1188",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Growgoland Water Fun"
+    },
+    "name": "Growgoland Water Fun"
+  },
+  {
+    "id": 110,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 480,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Teuku Umar, Kadipaten",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/catalog-110.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATaman_Lokomotif.jpg",
+      "photographer": "Yohanadisetiawanbjn",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Yohanadisetiawanbjn, Wikimedia Commons, CC BY 4.0",
+      "file": "assets/images/catalog-110.webp",
+      "originalTitle": "File:Taman Lokomotif.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Taman_Lokomotif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 9,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.5/5",
+      "csvReviews": "480",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Taman Lokomotif"
+    },
+    "name": "Taman Lokomotif"
+  },
+  {
+    "id": 111,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.3,
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 375,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Kadipaten, Bojonegoro",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 10,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.3/5",
+      "csvReviews": "375",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Taman Bengawan Solo"
+    },
+    "name": "Taman Bengawan Solo"
+  },
+  {
+    "id": 112,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 14347,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "VV2J+73W, Jl. Imam Bonjol Jl. Pahlawan, Ledok Kulon Tiga, Ledok Wetan, Kec. Bojonegoro, Kabupaten Bojonegoro, Jawa Timur 62113",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/catalog-112.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAlun_Alun_Bojonegoro_02.jpg",
+      "photographer": "Candramawa99",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Candramawa99, Wikimedia Commons, CC BY 4.0",
+      "file": "assets/images/catalog-112.webp",
+      "originalTitle": "File:Alun Alun Bojonegoro 02.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Alun_Alun_Bojonegoro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 11,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.4/5",
+      "csvReviews": "14347",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Alun-alun Bojonegoro"
+    },
+    "name": "Alun-alun Bojonegoro"
+  },
+  {
+    "id": 113,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Religi",
+    "kategori": "religi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.8,
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 1207,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "VV2H+6M2, Jl. Hasyim Asyari, Kauman, Kec. Bojonegoro, Kabupaten Bojonegoro, Jawa Timur 62113",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Religi",
+      "Wisata Religi",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/catalog-113.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMasjid_Agung_Darussalam_Bojonegoro_01.jpg",
+      "photographer": "Candramawa99",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Candramawa99, Wikimedia Commons, CC BY 4.0",
+      "file": "assets/images/catalog-113.webp",
+      "originalTitle": "File:Masjid Agung Darussalam Bojonegoro 01.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Masjid_Agung_Darussalam_Bojonegoro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 12,
+      "csvCategory": "Wisata Religi",
+      "csvRating": "4.8/5",
+      "csvReviews": "1207",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Masjid Agung Darussalam Bojonegoro"
+    },
+    "name": "Masjid Agung Darussalam Bojonegoro"
+  },
+  {
+    "id": 114,
+    "city": "Kab. Bojonegoro",
+    "region": "Kab. Bojonegoro",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 265,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "V4F4+X3X, Jl. Baureno-Bojonegoro, Mongkrong, Baureno, Kec. Baureno, Kabupaten Bojonegoro, Jawa Timur 62192",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Bojonegoro"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 13,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.5/5",
+      "csvReviews": "265",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Taman Gajah Bolong"
+    },
+    "name": "Taman Gajah Bolong"
+  },
+  {
+    "id": 115,
+    "city": "Kab. Lamongan",
+    "region": "Kab. Lamongan",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.1,
+    "aggregateRating": {
+      "value": 4.1,
+      "count": 333,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Gondanglor, Kec. Sugio",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Lamongan"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 14,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.1/5",
+      "csvReviews": "333",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Waduk Gondang"
+    },
+    "name": "Waduk Gondang"
+  },
+  {
+    "id": 116,
+    "city": "Kab. Lamongan",
+    "region": "Kab. Lamongan",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.3,
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 895,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Labuhan, Kec. Brondong",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Lamongan"
+    ],
+    "image": "assets/images/catalog-116.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Kutang_Lamongan.jpg",
+      "photographer": "Government of Lamongan, Indonesia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "Government of Lamongan, Indonesia, Wikimedia Commons, Public domain",
+      "file": "assets/images/catalog-116.webp",
+      "originalTitle": "File:Pantai Kutang Lamongan.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Pantai_Kutang_Lamongan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons",
+      "licenseUrlNote": "Commons API menandai berkas Public domain tetapi tidak memberikan URL lisensi spesifik; tautan ini menjelaskan kebijakan kategori lisensi Commons."
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 19,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.3/5",
+      "csvReviews": "895",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Kutang"
+    },
+    "name": "Pantai Kutang"
+  },
+  {
+    "id": 117,
+    "city": "Kab. Lamongan",
+    "region": "Kab. Lamongan",
+    "category": "Religi",
+    "kategori": "religi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 226,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Sendangduwur, Kec. Paciran",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Religi",
+      "Wisata Religi",
+      "Kab.",
+      "Lamongan"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 20,
+      "csvCategory": "Wisata Religi",
+      "csvRating": "4.6/5",
+      "csvReviews": "226",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Makam Sunan Sendang Duwur"
+    },
+    "name": "Makam Sunan Sendang Duwur"
+  },
+  {
+    "id": 118,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.3,
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 6613,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Panyuran, Kec. Palang",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 22,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.3/5",
+      "csvReviews": "6613",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Kelapa Tuban"
+    },
+    "name": "Pantai Kelapa Tuban"
+  },
+  {
+    "id": 119,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Religi",
+    "kategori": "religi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.8,
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 3480,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Bonang, Kutorejo, Kec. Tuban",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Religi",
+      "Wisata Religi",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 24,
+      "csvCategory": "Wisata Religi",
+      "csvRating": "4.8/5",
+      "csvReviews": "3480",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Masjid Agung Tuban"
+    },
+    "name": "Masjid Agung Tuban"
+  },
+  {
+    "id": 120,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.2,
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 1319,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Sugihwaras, Kec. Jenu",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/catalog-120.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APemandangan_Pantai_Cemara_Tuban-5.jpg",
+      "photographer": "Indonesiagood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Indonesiagood, Wikimedia Commons, CC BY 4.0",
+      "file": "assets/images/catalog-120.webp",
+      "originalTitle": "File:Pemandangan Pantai Cemara Tuban-5.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Pemandangan_Pantai_Cemara_Tuban-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 26,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.2/5",
+      "csvReviews": "1319",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Cemara Tuban"
+    },
+    "name": "Pantai Cemara Tuban"
+  },
+  {
+    "id": 121,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 322,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Kedungjambangan, Kec. Singgahan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 27,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.4/5",
+      "csvReviews": "322",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pemandian Air Panas Nganget"
+    },
+    "name": "Pemandian Air Panas Nganget"
+  },
+  {
+    "id": 122,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.2,
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 2163,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Bogoran, Bogorejo, Kec. Bancar",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/catalog-122.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Sowan_Tuban.jpg",
+      "photographer": "Government of Tuban, Indonesia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "Government of Tuban, Indonesia, Wikimedia Commons, Public domain",
+      "file": "assets/images/catalog-122.webp",
+      "originalTitle": "File:Pantai Sowan Tuban.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Pantai_Sowan_Tuban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons",
+      "licenseUrlNote": "Commons API menandai berkas Public domain tetapi tidak memberikan URL lisensi spesifik; tautan ini menjelaskan kebijakan kategori lisensi Commons."
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 28,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.2/5",
+      "csvReviews": "2163",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Sowan"
+    },
+    "name": "Pantai Sowan"
+  },
+  {
+    "id": 123,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.2,
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 1671,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Ngino, Kec. Semanding",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 29,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.2/5",
+      "csvReviews": "1671",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Sendang Asmoro"
+    },
+    "name": "Sendang Asmoro"
+  },
+  {
+    "id": 124,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Sejarah",
+    "kategori": "sejarah",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 167,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. RA. Kartini No.03, Kutorejo, Kec. Tuban, Kabupaten Tuban, Jawa Timur 62311",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Sejarah",
+      "Wisata Sejarah",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 30,
+      "csvCategory": "Wisata Sejarah",
+      "csvRating": "4.4/5",
+      "csvReviews": "167",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Museum Kambang Putih"
+    },
+    "name": "Museum Kambang Putih"
+  },
+  {
+    "id": 125,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 1173,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Juwiri, Mandirejo, Kec. Merakurak, Kabupaten Tuban, Jawa Timur 62355",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 32,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.5/5",
+      "csvReviews": "1173",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Wisata Silowo Merakurak"
+    },
+    "name": "Wisata Silowo Merakurak"
+  },
+  {
+    "id": 126,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 526,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jalan Raya Merakurak - Montong, Kedungsari, Tuwiri Wetan, Kec. Merakurak, Kabupaten Tuban, Jawa Timur 62355",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 33,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.4/5",
+      "csvReviews": "526",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Jatiwangi Park Tuban"
+    },
+    "name": "Jatiwangi Park Tuban"
+  },
+  {
+    "id": 127,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 6465,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "4338+X39, Kutorejo, Kec. Tuban, Kabupaten Tuban, Jawa Timur 62311",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 35,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.5/5",
+      "csvReviews": "6465",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Alun-alun Tuban"
+    },
+    "name": "Alun-alun Tuban"
+  },
+  {
+    "id": 128,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 6039,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "6XM9+M6W, Remen, Kec. Jenu, Kabupaten Tuban, Jawa Timur 62352",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 36,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.4/5",
+      "csvReviews": "6039",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Remen"
+    },
+    "name": "Pantai Remen"
+  },
+  {
+    "id": 129,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 461,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "6XJG+832, Dusun Mlangwe, Mentoso, Jenu, Tuban Regency, East Java 62352",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 37,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.6/5",
+      "csvReviews": "461",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Sumur Pawon"
+    },
+    "name": "Pantai Sumur Pawon"
+  },
+  {
+    "id": 130,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 775,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Syech Subakir Laut Jawa, Awar Awar, Tasikharjo, Kec. Jenu, Kabupaten Tuban, Jawa Timur 62352",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/catalog-130.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Panduri.jpg",
+      "photographer": "Sang Notu",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Sang Notu, Wikimedia Commons, CC0",
+      "file": "assets/images/catalog-130.webp",
+      "originalTitle": "File:Pantai Panduri.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Pantai_Panduri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 38,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.6/5",
+      "csvReviews": "775",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Panduri"
+    },
+    "name": "Pantai Panduri"
+  },
+  {
+    "id": 131,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 4052,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Nasional 1, Karangdowo, Socorejo, Kec. Jenu, Kabupaten Tuban, Jawa Timur 62352",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 39,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.5/5",
+      "csvReviews": "4052",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Semilir"
+    },
+    "name": "Pantai Semilir"
+  },
+  {
+    "id": 132,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 3.5,
+    "aggregateRating": {
+      "value": 3.5,
+      "count": 28,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "42WC+VR9, Nggirsapi, Sugihwaras, Kec. Jenu, Kabupaten Tuban, Jawa Timur 62352",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 40,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "3.5/5",
+      "csvReviews": "28",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Aladin"
+    },
+    "name": "Pantai Aladin"
+  },
+  {
+    "id": 133,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.7,
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 678,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "6WCF+J9, Purworejo, Kabupaten Tuban, Jawa Timur",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 41,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.7/5",
+      "csvReviews": "678",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Dermaga"
+    },
+    "name": "Pantai Dermaga"
+  },
+  {
+    "id": 134,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.8,
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 80,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "XX2W+4PH, Jl. Jaten Cilik, Dusun Gembong, Rengel, Kec. Rengel, Kabupaten Tuban, Jawa Timur 62371",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 42,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.8/5",
+      "csvReviews": "80",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Goa Nganten"
+    },
+    "name": "Goa Nganten"
+  },
+  {
+    "id": 135,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.9,
+    "aggregateRating": {
+      "value": 4.9,
+      "count": 18,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "W2XF+P67, Jl. Sendang Beron, Beron, Punggulrejo, Kec. Rengel, Kabupaten Tuban, Jawa Timur 62371",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 43,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.9/5",
+      "csvReviews": "18",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Taman Sendang Beron"
+    },
+    "name": "Taman Sendang Beron"
+  },
+  {
+    "id": 136,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.3,
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 831,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "2RP4+C64, Krawak, Singgahan, Krajan, Guwoterus, Kec. Montong, Kabupaten Tuban, Jawa Timur 62361",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/catalog-136.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKrawak_spring%2C_East_Java%2C_Indonesia.jpg",
+      "photographer": "AQIL BAYU JALA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "AQIL BAYU JALA, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-136.webp",
+      "originalTitle": "File:Krawak spring, East Java, Indonesia.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Krawak_spring%2C_East_Java%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 44,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.3/5",
+      "csvReviews": "831",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Mata Air Krawak"
+    },
+    "name": "Mata Air Krawak"
+  },
+  {
+    "id": 137,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 321,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "428W+XPG, Karangrejo, Sugihwaras, Kec. Jenu, Kabupaten Tuban, Jawa Timur 62314",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 45,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.6/5",
+      "csvReviews": "321",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Taman Abirama"
+    },
+    "name": "Taman Abirama"
+  },
+  {
+    "id": 138,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.2,
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 2965,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Rengel No.155, Dusun Purboyo Mayang, Rengel, Kec. Rengel, Kabupaten Tuban, Jawa Timur 62371",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 46,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.2/5",
+      "csvReviews": "2965",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Goa Ngerong"
+    },
+    "name": "Goa Ngerong"
+  },
+  {
+    "id": 139,
+    "city": "Kab. Tuban",
+    "region": "Kab. Tuban",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 400,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "6W87+QHV, Glagah, Temaji, Kec. Jenu, Kabupaten Tuban, Jawa Timur 62352",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Tuban"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 47,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.4/5",
+      "csvReviews": "400",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Surindah"
+    },
+    "name": "Pantai Surindah"
+  },
+  {
+    "id": 140,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 58785,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Taman Bungkul, Darmo, Wonokromo",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/catalog-140.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATaman_Bungkul_2016.jpg",
+      "photographer": "consigliere ivan from Bontang, Indonesia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "consigliere ivan from Bontang, Indonesia, Wikimedia Commons, CC BY 2.0",
+      "file": "assets/images/catalog-140.webp",
+      "originalTitle": "File:Taman Bungkul 2016.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Taman_Bungkul_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 48,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.6/5",
+      "csvReviews": "58785",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Taman Bungkul"
+    },
+    "name": "Taman Bungkul"
+  },
+  {
+    "id": 141,
+    "city": "Kota Batu",
+    "region": "Kota Batu",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 43771,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Ir. Soekarno No.144, Beji",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Batu"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 52,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.5/5",
+      "csvReviews": "43771",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Jawa Timur Park 3 (Dino Park & The Legend Stars)"
+    },
+    "name": "Jawa Timur Park 3 (Dino Park & The Legend Stars)"
+  },
+  {
+    "id": 142,
+    "city": "Kab. Pasuruan",
+    "region": "Kab. Pasuruan",
+    "category": "Edukasi",
+    "kategori": "edukasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 40441,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Prigen No.8, Plembon, Prigen",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Edukasi",
+      "Wisata Edukasi",
+      "Kab.",
+      "Pasuruan"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 53,
+      "csvCategory": "Wisata Edukasi",
+      "csvRating": "4.6/5",
+      "csvReviews": "40441",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Cimory Dairyland Prigen"
+    },
+    "name": "Cimory Dairyland Prigen"
+  },
+  {
+    "id": 143,
+    "city": "Kota Batu",
+    "region": "Kota Batu",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 38887,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Hayam Wuruk No.1, Oro-Oro Ombo",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Batu"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 55,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.5/5",
+      "csvReviews": "38887",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Batu Night Spectacular (BNS)"
+    },
+    "name": "Batu Night Spectacular (BNS)"
+  },
+  {
+    "id": 144,
+    "city": "Kota Batu",
+    "region": "Kota Batu",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.7,
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 34768,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Diponegoro, Sisir, Kec. Batu",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Batu"
+    ],
+    "image": "assets/images/catalog-144.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAlun-alun_kota_Batu.jpg",
+      "photographer": "Muufii",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Muufii, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-144.webp",
+      "originalTitle": "File:Alun-alun kota Batu.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Alun-alun_kota_Batu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 56,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.7/5",
+      "csvReviews": "34768",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Alun-Alun Kota Batu"
+    },
+    "name": "Alun-Alun Kota Batu"
+  },
+  {
+    "id": 145,
+    "city": "Kab. Blitar",
+    "region": "Kab. Blitar",
+    "category": "Edukasi",
+    "kategori": "edukasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 31948,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Banteng - Blorok No.18, Plosorejo, Kademangan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Edukasi",
+      "Wisata Edukasi",
+      "Kab.",
+      "Blitar"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 57,
+      "csvCategory": "Wisata Edukasi",
+      "csvRating": "4.5/5",
+      "csvReviews": "31948",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Kampung Coklat"
+    },
+    "name": "Kampung Coklat"
+  },
+  {
+    "id": 146,
+    "city": "Kab. Pasuruan",
+    "region": "Kab. Pasuruan",
+    "category": "Religi",
+    "kategori": "religi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.7,
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 27987,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Kasri No.18, Petungasri, Pandaan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Religi",
+      "Wisata Religi",
+      "Kab.",
+      "Pasuruan"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 59,
+      "csvCategory": "Wisata Religi",
+      "csvRating": "4.7/5",
+      "csvReviews": "27987",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Masjid Cheng Hoo Pandaan"
+    },
+    "name": "Masjid Cheng Hoo Pandaan"
+  },
+  {
+    "id": 147,
+    "city": "Kab. Malang",
+    "region": "Kab. Malang",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 27477,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jurangrejo, Pandesari, Pujon",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Malang"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 61,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.6/5",
+      "csvReviews": "27477",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Flora Wisata San Terra de Laponte"
+    },
+    "name": "Flora Wisata San Terra de Laponte"
+  },
+  {
+    "id": 148,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 23722,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Perak Utara, Kec. Pabean Cantikan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/catalog-148.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASurabaya_North_Quay_-_Tanjung_Perak_at_Night.jpg",
+      "photographer": "consigliere ivan from Bontang, Indonesia",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "consigliere ivan from Bontang, Indonesia, Wikimedia Commons, CC0",
+      "file": "assets/images/catalog-148.webp",
+      "originalTitle": "File:Surabaya North Quay - Tanjung Perak at Night.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Surabaya_North_Quay_-_Tanjung_Perak_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 62,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.4/5",
+      "csvReviews": "23722",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Surabaya North Quay"
+    },
+    "name": "Surabaya North Quay"
+  },
+  {
+    "id": 149,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Religi",
+    "kategori": "religi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.7,
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 22045,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Ampel Masjid No.53, Semampir",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Religi",
+      "Wisata Religi",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 63,
+      "csvCategory": "Wisata Religi",
+      "csvRating": "4.7/5",
+      "csvReviews": "22045",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Masjid Sunan Ampel & Kawasan Wisata Religi Ampel"
+    },
+    "name": "Masjid Sunan Ampel & Kawasan Wisata Religi Ampel"
+  },
+  {
+    "id": 150,
+    "city": "Kota Batu",
+    "region": "Kota Batu",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 18999,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Dewi Sartika Atas No.2, Sisir",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Batu"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 64,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.5/5",
+      "csvReviews": "18999",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Jawa Timur Park 1"
+    },
+    "name": "Jawa Timur Park 1"
+  },
+  {
+    "id": 151,
+    "city": "Kab. Malang",
+    "region": "Kab. Malang",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 18450,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Karangsuko, Kec. Pagelaran",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Malang"
+    ],
+    "image": "assets/images/catalog-151.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASumber_Maron_Malang.jpg",
+      "photographer": "Government of Malang",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "Government of Malang, Wikimedia Commons, Public domain",
+      "file": "assets/images/catalog-151.webp",
+      "originalTitle": "File:Sumber Maron Malang.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sumber_Maron_Malang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons",
+      "licenseUrlNote": "Commons API menandai berkas Public domain tetapi tidak memberikan URL lisensi spesifik; tautan ini menjelaskan kebijakan kategori lisensi Commons."
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 65,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.5/5",
+      "csvReviews": "18450",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Sumber Maron"
+    },
+    "name": "Sumber Maron"
+  },
+  {
+    "id": 152,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Sejarah",
+    "kategori": "sejarah",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 17029,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Pemuda No.39, Embong Kaliasin",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Sejarah",
+      "Wisata Sejarah",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/catalog-152.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABagian_Dalam_Monumen_Kapal_Selam_(Monkasel)_Surabaya_5.jpg",
+      "photographer": "Diahasy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Diahasy, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-152.webp",
+      "originalTitle": "File:Bagian Dalam Monumen Kapal Selam (Monkasel) Surabaya 5.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bagian_Dalam_Monumen_Kapal_Selam_%28Monkasel%29_Surabaya_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 66,
+      "csvCategory": "Wisata Sejarah",
+      "csvRating": "4.5/5",
+      "csvReviews": "17029",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Monumen Kapal Selam (Monkasel)"
+    },
+    "name": "Monumen Kapal Selam (Monkasel)"
+  },
+  {
+    "id": 153,
+    "city": "Kab. Pasuruan",
+    "region": "Kab. Pasuruan",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 13063,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Surabaya-Malang Km.65, Purwodadi",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Pasuruan"
+    ],
+    "image": "assets/images/catalog-153.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKebun_Raya_Purwodadi_(Menara_Pandang_%26_Rumah_Kaca).png",
+      "photographer": "Pinerineks",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Pinerineks, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-153.webp",
+      "originalTitle": "File:Kebun Raya Purwodadi (Menara Pandang & Rumah Kaca).png",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kebun_Raya_Purwodadi_%28Menara_Pandang_%26_Rumah_Kaca%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 69,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.6/5",
+      "csvReviews": "13063",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Kebun Raya Purwodadi"
+    },
+    "name": "Kebun Raya Purwodadi"
+  },
+  {
+    "id": 154,
+    "city": "Kab. Pasuruan",
+    "region": "Kab. Pasuruan",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 11050,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Surabaya-Malang Km.48, Pandaan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Pasuruan"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 74,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.6/5",
+      "csvReviews": "11050",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "The Taman Dayu"
+    },
+    "name": "The Taman Dayu"
+  },
+  {
+    "id": 155,
+    "city": "Kota Malang",
+    "region": "Kota Malang",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.8,
+    "aggregateRating": {
+      "value": 4.8,
+      "count": 11034,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Graha Kencana Utara V, Karanglo",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Malang"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 75,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.8/5",
+      "csvReviews": "11034",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Hawai Waterpark Malang"
+    },
+    "name": "Hawai Waterpark Malang"
+  },
+  {
+    "id": 156,
+    "city": "Kota Probolinggo",
+    "region": "Kota Probolinggo",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.3,
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 10592,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Pelabuhan Perikanan Pantai, Mayangan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kota",
+      "Probolinggo"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 76,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.3/5",
+      "csvReviews": "10592",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "BJBR (BeeJay Bakau Resort)"
+    },
+    "name": "BJBR (BeeJay Bakau Resort)"
+  },
+  {
+    "id": 157,
+    "city": "Kab. Banyuwangi",
+    "region": "Kab. Banyuwangi",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 9953,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Purwosari, Benculuk, Kec. Cluring",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Banyuwangi"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 78,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.6/5",
+      "csvReviews": "9953",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "De Djawatan Forest"
+    },
+    "name": "De Djawatan Forest"
+  },
+  {
+    "id": 158,
+    "city": "Kab. Malang",
+    "region": "Kab. Malang",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 9866,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Mulyoagung No.188, Dau",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Malang"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 79,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.4/5",
+      "csvReviews": "9866",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Taman Rekreasi Sengkaling"
+    },
+    "name": "Taman Rekreasi Sengkaling"
+  },
+  {
+    "id": 159,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 9564,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Ketabang Kali No.6, Genteng",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 80,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.6/5",
+      "csvReviews": "9564",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Taman Prestasi Surabaya"
+    },
+    "name": "Taman Prestasi Surabaya"
+  },
+  {
+    "id": 160,
+    "city": "Kab. Mojokerto",
+    "region": "Kab. Mojokerto",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 9306,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Ketapanrame, Kec. Trawas",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Mojokerto"
+    ],
+    "image": "assets/images/catalog-160.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAir_Terjun_Dlundung_39.jpg",
+      "photographer": "Alfinlutvianaaa",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Alfinlutvianaaa, Wikimedia Commons, CC0",
+      "file": "assets/images/catalog-160.webp",
+      "originalTitle": "File:Air Terjun Dlundung 39.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Air_Terjun_Dlundung_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 81,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.5/5",
+      "csvReviews": "9306",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Air Terjun Dlundung"
+    },
+    "name": "Air Terjun Dlundung"
+  },
+  {
+    "id": 161,
+    "city": "Kota Batu",
+    "region": "Kota Batu",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 9288,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Tlekung No.315, Junrejo",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Batu"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 82,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.4/5",
+      "csvReviews": "9288",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Batu Ekonomis Park"
+    },
+    "name": "Batu Ekonomis Park"
+  },
+  {
+    "id": 162,
+    "city": "Kota Batu",
+    "region": "Kota Batu",
+    "category": "Petualangan",
+    "kategori": "petualangan",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.7,
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 9127,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Gn. Banyak, Songgokerto, Batu",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Petualangan",
+      "Wisata Petualangan",
+      "Kota",
+      "Batu"
+    ],
+    "image": "assets/images/catalog-162.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABatu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+      "photographer": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA, Wikimedia Commons, CC BY 2.0",
+      "file": "assets/images/catalog-162.webp",
+      "originalTitle": "File:Batu pemandangan dari Paralayang Gunung Banyak.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 83,
+      "csvCategory": "Wisata Petualangan",
+      "csvRating": "4.7/5",
+      "csvReviews": "9127",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Paralayang Gunung Banyak"
+    },
+    "name": "Paralayang Gunung Banyak"
+  },
+  {
+    "id": 163,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Religi",
+    "kategori": "religi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.9,
+    "aggregateRating": {
+      "value": 4.9,
+      "count": 8687,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Masjid Al-Akbar Timur No.1, Pagesangan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Religi",
+      "Wisata Religi",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/catalog-163.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMasjid_Nasional_Al-Akbar_Surabaya-2.jpg",
+      "photographer": "Indonesiagood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Indonesiagood, Wikimedia Commons, CC BY 4.0",
+      "file": "assets/images/catalog-163.webp",
+      "originalTitle": "File:Masjid Nasional Al-Akbar Surabaya-2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Masjid_Nasional_Al-Akbar_Surabaya-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 84,
+      "csvCategory": "Wisata Religi",
+      "csvRating": "4.9/5",
+      "csvReviews": "8687",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Masjid Nasional Al-Akbar Surabaya"
+    },
+    "name": "Masjid Nasional Al-Akbar Surabaya"
+  },
+  {
+    "id": 164,
+    "city": "Kab. Gresik",
+    "region": "Kab. Gresik",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.2,
+    "aggregateRating": {
+      "value": 4.2,
+      "count": 8444,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Rejodadi, Campurejo, Kec. Panceng",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Gresik"
+    ],
+    "image": "assets/images/catalog-164.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APantai_Delegan.jpg",
+      "photographer": "Henry Trias Puguh Jatmiko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Henry Trias Puguh Jatmiko, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-164.webp",
+      "originalTitle": "File:Pantai Delegan.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Pantai_Delegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 85,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.2/5",
+      "csvReviews": "8444",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Delegan"
+    },
+    "name": "Pantai Delegan"
+  },
+  {
+    "id": 165,
+    "city": "Kab. Malang",
+    "region": "Kab. Malang",
+    "category": "Pantai",
+    "kategori": "bahari",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 8442,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Tambakrejo, Kec. Sumbermanjing Wetan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Pantai",
+      "Wisata Bahari",
+      "Kab.",
+      "Malang"
+    ],
+    "image": "assets/images/catalog-165.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Beauty_Of_Teluk_Asmara.jpg",
+      "photographer": "Imjo9874",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Imjo9874, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-165.webp",
+      "originalTitle": "File:The Beauty Of Teluk Asmara.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Beauty_Of_Teluk_Asmara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 86,
+      "csvCategory": "Wisata Bahari",
+      "csvRating": "4.6/5",
+      "csvReviews": "8442",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pantai Teluk Asmara"
+    },
+    "name": "Pantai Teluk Asmara"
+  },
+  {
+    "id": 166,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.3,
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 8101,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Wonorejo No.1, Rungkut",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/catalog-166.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEkowisata_Mangrove_Wonorejo.jpg",
+      "photographer": "Lasthib",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Lasthib, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-166.webp",
+      "originalTitle": "File:Ekowisata Mangrove Wonorejo.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ekowisata_Mangrove_Wonorejo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 88,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.3/5",
+      "csvReviews": "8101",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Ekowisata Mangrove Wonorejo"
+    },
+    "name": "Ekowisata Mangrove Wonorejo"
+  },
+  {
+    "id": 167,
+    "city": "Kota Batu",
+    "region": "Kota Batu",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 7624,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Tulungrejo, Kec. Bumiaji (Taman Hutan Raya R. Soerjo)",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kota",
+      "Batu"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 90,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.4/5",
+      "csvReviews": "7624",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Pemandian Air Panas Cangar"
+    },
+    "name": "Pemandian Air Panas Cangar"
+  },
+  {
+    "id": 168,
+    "city": "Kab. Kediri",
+    "region": "Kab. Kediri",
+    "category": "Edukasi",
+    "kategori": "edukasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.9,
+    "aggregateRating": {
+      "value": 4.9,
+      "count": 7614,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Tulungrejo & Pelem, Kec. Pare",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Edukasi",
+      "Wisata Edukasi",
+      "Kab.",
+      "Kediri"
+    ],
+    "image": "assets/images/catalog-168.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATulisan_Monumen_Kampung_Inggris%2C_Pare.jpg",
+      "photographer": "Eichii",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Eichii, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-168.webp",
+      "originalTitle": "File:Tulisan Monumen Kampung Inggris, Pare.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Tulisan_Monumen_Kampung_Inggris%2C_Pare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 91,
+      "csvCategory": "Wisata Edukasi",
+      "csvRating": "4.9/5",
+      "csvReviews": "7614",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Kampung Inggris Pare"
+    },
+    "name": "Kampung Inggris Pare"
+  },
+  {
+    "id": 169,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 7591,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Kendalsari Blok RK No.70, Wonorejo, Rungkut",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 92,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.5/5",
+      "csvReviews": "7591",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Kebun Bibit Wonorejo"
+    },
+    "name": "Kebun Bibit Wonorejo"
+  },
+  {
+    "id": 170,
+    "city": "Kab. Malang",
+    "region": "Kab. Malang",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 7536,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Dusun Jarak Ijo, Ngadas, Poncokusumo",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Malang"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 93,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.6/5",
+      "csvReviews": "7536",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Bromo Hillside"
+    },
+    "name": "Bromo Hillside"
+  },
+  {
+    "id": 171,
+    "city": "Kab. Probolinggo",
+    "region": "Kab. Probolinggo",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.7,
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 6780,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Sariwani, Kec. Sukapura (TNBTS)",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Probolinggo"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 96,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.7/5",
+      "csvReviews": "6780",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Bukit Teletubbies Bromo"
+    },
+    "name": "Bukit Teletubbies Bromo"
+  },
+  {
+    "id": 172,
+    "city": "Kab. Magetan",
+    "region": "Kab. Magetan",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 6779,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Sarangan, Cemorosewu, Plaosan",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kab.",
+      "Magetan"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 97,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.4/5",
+      "csvReviews": "6779",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Mojosemi Forest Park"
+    },
+    "name": "Mojosemi Forest Park"
+  },
+  {
+    "id": 173,
+    "city": "Kota Batu",
+    "region": "Kota Batu",
+    "category": "Rekreasi",
+    "kategori": "rekreasi",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 6728,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Pandanrejo No.91, Bumiaji",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Rekreasi",
+      "Wisata Rekreasi",
+      "Kota",
+      "Batu"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 98,
+      "csvCategory": "Wisata Rekreasi",
+      "csvRating": "4.6/5",
+      "csvReviews": "6728",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Batu Love Garden (Baloga)"
+    },
+    "name": "Batu Love Garden (Baloga)"
+  },
+  {
+    "id": 174,
+    "city": "Kab. Malang",
+    "region": "Kab. Malang",
+    "category": "Agrowisata",
+    "kategori": "agrowisata",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 6586,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Pujon Kidul, Kec. Pujon",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Agrowisata",
+      "Agrowisata",
+      "Kab.",
+      "Malang"
+    ],
+    "image": "assets/images/catalog-174.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACAFE_SAWAH_PUJON_KIDUL.jpg",
+      "photographer": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA, Wikimedia Commons, CC BY 2.0",
+      "file": "assets/images/catalog-174.webp",
+      "originalTitle": "File:CAFE SAWAH PUJON KIDUL.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/CAFE_SAWAH_PUJON_KIDUL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 100,
+      "csvCategory": "Agrowisata",
+      "csvRating": "4.6/5",
+      "csvReviews": "6586",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Desa Wisata Pujon Kidul"
+    },
+    "name": "Desa Wisata Pujon Kidul"
+  },
+  {
+    "id": 175,
+    "city": "Kab. Bangkalan",
+    "region": "Kab. Bangkalan",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.4,
+    "aggregateRating": {
+      "value": 4.4,
+      "count": 6406,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jakan, Parseh, Kec. Socah",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Bangkalan"
+    ],
+    "image": "assets/images/catalog-175.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABukit_Jaddih.jpg",
+      "photographer": "Cynthia.veronica",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Cynthia.veronica, Wikimedia Commons, CC BY-SA 4.0",
+      "file": "assets/images/catalog-175.webp",
+      "originalTitle": "File:Bukit Jaddih.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bukit_Jaddih.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 101,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.4/5",
+      "csvReviews": "6406",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Bukit Jaddih"
+    },
+    "name": "Bukit Jaddih"
+  },
+  {
+    "id": 176,
+    "city": "Kab. Probolinggo",
+    "region": "Kab. Probolinggo",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.7,
+    "aggregateRating": {
+      "value": 4.7,
+      "count": 6093,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Ngadisari, Kec. Sukapura",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Probolinggo"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 102,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.7/5",
+      "csvReviews": "6093",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Puncak Seruni Point"
+    },
+    "name": "Puncak Seruni Point"
+  },
+  {
+    "id": 177,
+    "city": "Kota Surabaya",
+    "region": "Kota Surabaya",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.3,
+    "aggregateRating": {
+      "value": 4.3,
+      "count": 6014,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Jl. Raya Marina Asri, Keputih, Sukolilo",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kota",
+      "Surabaya"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 103,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.3/5",
+      "csvReviews": "6014",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Hutan Bambu Keputih"
+    },
+    "name": "Hutan Bambu Keputih"
+  },
+  {
+    "id": 178,
+    "city": "Kab. Ngawi",
+    "region": "Kab. Ngawi",
+    "category": "Alam",
+    "kategori": "alam",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.6,
+    "aggregateRating": {
+      "value": 4.6,
+      "count": 6003,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Girikerto, Kec. Sine",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Alam",
+      "Wisata Alam",
+      "Kab.",
+      "Ngawi"
+    ],
+    "image": "assets/images/no-image.svg",
+    "photo": null,
+    "photoStatus": "needs_manual_search",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 104,
+      "csvCategory": "Wisata Alam",
+      "csvRating": "4.6/5",
+      "csvReviews": "6003",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Srambang Park Ngawi"
+    },
+    "name": "Srambang Park Ngawi"
+  },
+  {
+    "id": 179,
+    "city": "Kab. Malang",
+    "region": "Kab. Malang",
+    "category": "Agrowisata",
+    "kategori": "agrowisata",
+    "price": null,
+    "priceLabel": "Belum tersedia",
+    "rating": 4.5,
+    "aggregateRating": {
+      "value": 4.5,
+      "count": 5871,
+      "source": "wisata jatim akhir2.csv",
+      "sourceDate": null,
+      "verification": "source-provided; publication date unknown"
+    },
+    "lat": null,
+    "lng": null,
+    "address": "Toyomarto, Kec. Singosari",
+    "description": null,
+    "hours": null,
+    "bestTime": null,
+    "visitDuration": null,
+    "facilities": [],
+    "accessScore": null,
+    "accessLabel": "Belum tersedia",
+    "tags": [
+      "Agrowisata",
+      "Agrowisata",
+      "Kab.",
+      "Malang"
+    ],
+    "image": "assets/images/catalog-179.webp",
+    "photo": {
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKebun_teh_Wonosari_Malang.jpg",
+      "photographer": "Muufii",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Muufii, Wikimedia Commons, CC BY 4.0",
+      "file": "assets/images/catalog-179.webp",
+      "originalTitle": "File:Kebun teh Wonosari Malang.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Kebun_teh_Wonosari_Malang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "transform": "Disusun pada kanvas WebP 1200x675 dengan latar blur; objek utama dipertahankan tanpa peregangan.",
+      "curation": "Kecocokan nama/tempat diperiksa dari judul dan deskripsi Commons"
+    },
+    "photoStatus": "commons_local",
+    "dataStatus": "partial",
+    "source": {
+      "csv": "data-sumber/wisata jatim akhir2.csv",
+      "csvRow": 105,
+      "csvCategory": "Agrowisata",
+      "csvRating": "4.5/5",
+      "csvReviews": "5871",
+      "aggregateRatingSource": "wisata jatim akhir2.csv",
+      "sumber_data": "CSV yang diberikan; detail lain belum tersedia",
+      "data_quality": "parsial",
+      "coordinates_status": "belum tersedia",
+      "csvName": "Kebun Teh Wonosari"
+    },
+    "name": "Kebun Teh Wonosari"
   }
 ];
-window.CATEGORIES = ["Semua","Religi","Sejarah","Alam","Pantai","Rekreasi","Budaya"];
+window.CATEGORIES = ["Semua","Religi","Sejarah","Alam","Pantai","Rekreasi","Budaya","Edukasi","Petualangan","Agrowisata"];
