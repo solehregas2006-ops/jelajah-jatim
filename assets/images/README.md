@@ -1,0 +1,1 @@
+Folder ini disediakan untuk foto destinasi lokal. Saat ini kartu menggunakan foto Unsplash yang ditentukan melalui ID foto di `js/data.js`; ubah URL sumber pada `js/app.js` bila ingin memakai file lokal.
