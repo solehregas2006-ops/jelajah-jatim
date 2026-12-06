@@ -12,11 +12,16 @@ Website katalog dan rekomendasi wisata Jawa Timur berbasis HTML, CSS, dan JavaSc
 
 - 104 destinasi Jawa Timur dengan ID asli, nama, kategori, kabupaten/kota, harga, rating, ulasan, deskripsi, fasilitas, access score, koordinat, serta metadata foto jika tersedia.
 - Cari, filter kategori, dan pengurutan destinasi.
-- Detail destinasi, rating pengguna, profil, minat, dan preferensi tersimpan melalui Local Storage.
+- Registrasi/login lokal dengan validasi dan sesi persisten di Local Storage. Kata sandi disimpan sebagai hash PBKDF2 bersalt, tetapi akun browser ini bukan sistem autentikasi yang aman.
+- Profil pengguna dapat diedit, termasuk nama, username, email, avatar bawaan, serta preferensi.
+- Rating 1–5 dengan alasan dan komentar dapat dikirim, diedit, dan dihapus; riwayat mencatat foto, rating, komentar, serta tanggal.
+- Akun, profil, avatar, preferensi, dan rating hanya tersimpan pada browser/perangkat masing-masing. Data tidak tersinkronisasi antarperangkat dan tidak dikirim ke server.
 - Rekomendasi Content-Based menggunakan TF-IDF dan cosine similarity. Fitur kata berasal dari nama, lokasi, kategori, tag, deskripsi, fasilitas, dan akses.
 - Collaborative Filtering berbasis tetangga pengguna dari interaksi contoh di `js/recommendation.js`; ID contoh dipetakan ke ID destinasi sumber yang tersedia. Nilai contoh hanya untuk demonstrasi, bukan hasil penelitian.
-- Skor hybrid menggabungkan CBF 65% dan CF 35% setelah ada rating pengguna; tanpa rating, urutan memakai CBF.
+- Skor hybrid menggabungkan CBF 65% dan CF 35% setelah ada rating positif. Rating 1–2 memberi penalti kemiripan konten, rating 3 netral, dan destinasi yang telah dinilai disembunyikan dari urutan rekomendasi personal (tetap tersedia pada Semua destinasi).
 - Peta Leaflet dengan tile OpenStreetMap dan marker destinasi.
+
+> Jangan gunakan ulang kata sandi penting. Local Storage dapat dibaca atau diubah oleh orang yang memakai browser/perangkat tersebut; login ini hanya untuk pengalaman lokal, bukan perlindungan akun sungguhan.
 
 ## Menerbitkan lewat GitHub Pages
 
