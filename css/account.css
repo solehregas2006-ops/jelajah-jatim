@@ -4,3 +4,11 @@
 @media(prefers-reduced-motion:reduce){.avatar-choice{transition:none}}
 /* Password controls and profile details */
 .password-field{position:relative}.password-field>.text-input{padding-right:54px}.password-toggle{position:absolute;right:4px;top:50%;transform:translateY(-50%);min-width:44px;min-height:44px;border:0;border-radius:10px;background:transparent;color:#52715a;font-size:20px;cursor:pointer}.password-toggle:focus-visible{outline:3px solid #d9a95d;outline-offset:3px}.account-information{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0 22px}.account-information>div{min-width:0;padding:13px 15px;border:1px solid #e6ebe6;border-radius:13px;background:#f8faf7}.account-information small,.account-information b{display:block}.account-information small{color:#748078;font-size:.78rem;margin-bottom:5px}.account-information b{overflow-wrap:anywhere;font-size:.92rem}.change-password-form{margin:24px 0;padding-top:20px;border-top:1px solid #e6ebe6}.change-password-form h3{margin:8px 0}.change-password-form .field-label{display:block;margin:12px 0 6px}.change-password-form .auth-message{min-height:1.3em}@media(max-width:680px){.account-information{grid-template-columns:1fr}}
+
+.recovery-link{display:block;width:fit-content;margin:12px 0 0 auto;color:var(--green);font-size:12px;font-weight:600}
+.recovery-link:hover{text-decoration:underline}
+.recovery-page{display:grid;place-items:center;min-height:100vh}
+.recovery-page .auth-dialog{background:white}
+.recovery-page .auth-content{align-self:center}
+.recovery-page .auth-message{font-size:12px}
+.recovery-page .recovery-link{margin:22px auto 0}

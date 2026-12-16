@@ -24,5 +24,12 @@ window.JELAJAH_SUPABASE_CONFIG = Object.freeze({
     return;
   }
 
+  // Keep recovery credentials in memory, separate from the main site's login.
+  if (document.currentScript.hasAttribute('data-recovery')) {
+    window.supabaseClient = window.supabase.createClient(url, publishableKey, {
+      auth: { persistSession: false, storageKey: 'jelajah-recovery', detectSessionInUrl: false }
+    });
+    return;
+  }
   window.supabaseClient = window.supabase.createClient(url, publishableKey);
 })();
